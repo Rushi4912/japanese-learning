@@ -1,0 +1,529 @@
+[
+  {
+    "word": "私",
+    "reading": "わたし",
+    "readingRomaji": "watashi",
+    "meanings": ["I", "me"],
+    "partOfSpeech": ["pronoun"],
+    "jlptLevel": "N5",
+    "exampleSentence": {
+      "japanese": "私は学生です。",
+      "reading": "わたしはがくせいです。",
+      "english": "I am a student."
+    }
+  },
+  {
+    "word": "あなた",
+    "reading": "あなた",
+    "readingRomaji": "anata",
+    "meanings": ["you"],
+    "partOfSpeech": ["pronoun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "これ",
+    "reading": "これ",
+    "readingRomaji": "kore",
+    "meanings": ["this"],
+    "partOfSpeech": ["pronoun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "それ",
+    "reading": "それ",
+    "readingRomaji": "sore",
+    "meanings": ["that"],
+    "partOfSpeech": ["pronoun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "あれ",
+    "reading": "あれ",
+    "readingRomaji": "are",
+    "meanings": ["that (over there)"],
+    "partOfSpeech": ["pronoun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "行く",
+    "reading": "いく",
+    "readingRomaji": "iku",
+    "meanings": ["to go"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5",
+    "exampleSentence": {
+      "japanese": "学校に行きます。",
+      "reading": "がっこうにいきます。",
+      "english": "I go to school."
+    }
+  },
+  {
+    "word": "来る",
+    "reading": "くる",
+    "readingRomaji": "kuru",
+    "meanings": ["to come"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "食べる",
+    "reading": "たべる",
+    "readingRomaji": "taberu",
+    "meanings": ["to eat"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5",
+    "exampleSentence": {
+      "japanese": "ご飯を食べます。",
+      "reading": "ごはんをたべます。",
+      "english": "I eat a meal."
+    }
+  },
+  {
+    "word": "飲む",
+    "reading": "のむ",
+    "readingRomaji": "nomu",
+    "meanings": ["to drink"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "見る",
+    "reading": "みる",
+    "readingRomaji": "miru",
+    "meanings": ["to see", "to look", "to watch"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "聞く",
+    "reading": "きく",
+    "readingRomaji": "kiku",
+    "meanings": ["to hear", "to listen", "to ask"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "話す",
+    "reading": "はなす",
+    "readingRomaji": "hanasu",
+    "meanings": ["to speak", "to talk"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "読む",
+    "reading": "よむ",
+    "readingRomaji": "yomu",
+    "meanings": ["to read"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "書く",
+    "reading": "かく",
+    "readingRomaji": "kaku",
+    "meanings": ["to write"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "買う",
+    "reading": "かう",
+    "readingRomaji": "kau",
+    "meanings": ["to buy"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "する",
+    "reading": "する",
+    "readingRomaji": "suru",
+    "meanings": ["to do"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "ある",
+    "reading": "ある",
+    "readingRomaji": "aru",
+    "meanings": ["to exist", "to be (inanimate)"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "いる",
+    "reading": "いる",
+    "readingRomaji": "iru",
+    "meanings": ["to exist", "to be (animate)"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "大きい",
+    "reading": "おおきい",
+    "readingRomaji": "ookii",
+    "meanings": ["big", "large"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "小さい",
+    "reading": "ちいさい",
+    "readingRomaji": "chiisai",
+    "meanings": ["small", "little"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "高い",
+    "reading": "たかい",
+    "readingRomaji": "takai",
+    "meanings": ["tall", "high", "expensive"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "安い",
+    "reading": "やすい",
+    "readingRomaji": "yasui",
+    "meanings": ["cheap", "inexpensive"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "新しい",
+    "reading": "あたらしい",
+    "readingRomaji": "atarashii",
+    "meanings": ["new"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "古い",
+    "reading": "ふるい",
+    "readingRomaji": "furui",
+    "meanings": ["old"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "いい",
+    "reading": "いい",
+    "readingRomaji": "ii",
+    "meanings": ["good"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "悪い",
+    "reading": "わるい",
+    "readingRomaji": "warui",
+    "meanings": ["bad"],
+    "partOfSpeech": ["adjective"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "人",
+    "reading": "ひと",
+    "readingRomaji": "hito",
+    "meanings": ["person", "people"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "友達",
+    "reading": "ともだち",
+    "readingRomaji": "tomodachi",
+    "meanings": ["friend"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "学生",
+    "reading": "がくせい",
+    "readingRomaji": "gakusei",
+    "meanings": ["student"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "先生",
+    "reading": "せんせい",
+    "readingRomaji": "sensei",
+    "meanings": ["teacher"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "本",
+    "reading": "ほん",
+    "readingRomaji": "hon",
+    "meanings": ["book"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "水",
+    "reading": "みず",
+    "readingRomaji": "mizu",
+    "meanings": ["water"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "ご飯",
+    "reading": "ごはん",
+    "readingRomaji": "gohan",
+    "meanings": ["rice", "meal"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "お茶",
+    "reading": "おちゃ",
+    "readingRomaji": "ocha",
+    "meanings": ["tea"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "駅",
+    "reading": "えき",
+    "readingRomaji": "eki",
+    "meanings": ["station"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "家",
+    "reading": "いえ",
+    "readingRomaji": "ie",
+    "meanings": ["house", "home"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "学校",
+    "reading": "がっこう",
+    "readingRomaji": "gakkou",
+    "meanings": ["school"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "今日",
+    "reading": "きょう",
+    "readingRomaji": "kyou",
+    "meanings": ["today"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "昨日",
+    "reading": "きのう",
+    "readingRomaji": "kinou",
+    "meanings": ["yesterday"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "明日",
+    "reading": "あした",
+    "readingRomaji": "ashita",
+    "meanings": ["tomorrow"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "今",
+    "reading": "いま",
+    "readingRomaji": "ima",
+    "meanings": ["now"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "ありがとう",
+    "reading": "ありがとう",
+    "readingRomaji": "arigatou",
+    "meanings": ["thank you"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "すみません",
+    "reading": "すみません",
+    "readingRomaji": "sumimasen",
+    "meanings": ["excuse me", "sorry"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "おはよう",
+    "reading": "おはよう",
+    "readingRomaji": "ohayou",
+    "meanings": ["good morning"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "こんにちは",
+    "reading": "こんにちは",
+    "readingRomaji": "konnichiwa",
+    "meanings": ["hello", "good afternoon"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "さようなら",
+    "reading": "さようなら",
+    "readingRomaji": "sayounara",
+    "meanings": ["goodbye"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "はい",
+    "reading": "はい",
+    "readingRomaji": "hai",
+    "meanings": ["yes"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "いいえ",
+    "reading": "いいえ",
+    "readingRomaji": "iie",
+    "meanings": ["no"],
+    "partOfSpeech": ["expression"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "分かります",
+    "reading": "わかります",
+    "readingRomaji": "wakarimasu",
+    "meanings": ["to understand"],
+    "partOfSpeech": ["verb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "日本",
+    "reading": "にほん",
+    "readingRomaji": "nihon",
+    "meanings": ["Japan"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "日本語",
+    "reading": "にほんご",
+    "readingRomaji": "nihongo",
+    "meanings": ["Japanese language"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "橋",
+    "reading": "はし",
+    "readingRomaji": "hashi",
+    "meanings": ["bridge"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "箸",
+    "reading": "はし",
+    "readingRomaji": "hashi",
+    "slugBase": "hashi-chopsticks",
+    "meanings": ["chopsticks"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5",
+    "notes": "Same reading as 橋 (bridge); slug disambiguated for URLs."
+  },
+  {
+    "word": "毎日",
+    "reading": "まいにち",
+    "readingRomaji": "mainichi",
+    "meanings": ["every day"],
+    "partOfSpeech": ["noun", "adverb"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "元気",
+    "reading": "げんき",
+    "readingRomaji": "genki",
+    "meanings": ["healthy", "energetic", "fine"],
+    "partOfSpeech": ["noun", "adjective"],
+    "jlptLevel": "N5",
+    "exampleSentence": {
+      "japanese": "お元気ですか。",
+      "reading": "おげんきですか。",
+      "english": "How are you?"
+    }
+  },
+  {
+    "word": "名前",
+    "reading": "なまえ",
+    "readingRomaji": "namae",
+    "meanings": ["name"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "電話",
+    "reading": "でんわ",
+    "readingRomaji": "denwa",
+    "meanings": ["telephone", "phone call"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "天気",
+    "reading": "てんき",
+    "readingRomaji": "tenki",
+    "meanings": ["weather"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "雨",
+    "reading": "あめ",
+    "readingRomaji": "ame",
+    "meanings": ["rain"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "犬",
+    "reading": "いぬ",
+    "readingRomaji": "inu",
+    "meanings": ["dog"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "猫",
+    "reading": "ねこ",
+    "readingRomaji": "neko",
+    "meanings": ["cat"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  {
+    "word": "車",
+    "reading": "くるま",
+    "readingRomaji": "kuruma",
+    "meanings": ["car", "vehicle"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  },
+  // TODO_VERIFY: confirm preferred classroom reading (きょうしつ vs 教室 standard gloss)
+  {
+    "word": "教室",
+    "reading": "きょうしつ",
+    "readingRomaji": "kyoushitsu",
+    "meanings": ["classroom"],
+    "partOfSpeech": ["noun"],
+    "jlptLevel": "N5"
+  }
+]

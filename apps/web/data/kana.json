@@ -1,0 +1,4038 @@
+{
+  "hiragana": [
+    {
+      "character": "あ",
+      "romaji": "a",
+      "script": "hiragana",
+      "row": "vowels",
+      "audio": "hiragana-a.mp3",
+      "exampleWords": [
+        {
+          "word": "あめ",
+          "reading": "ame",
+          "meaning": "rain",
+          "dictionarySlug": "ame"
+        },
+        {
+          "word": "あか",
+          "reading": "aka",
+          "meaning": "red",
+          "dictionarySlug": "aka"
+        },
+        {
+          "word": "あさ",
+          "reading": "asa",
+          "meaning": "morning",
+          "dictionarySlug": "asa"
+        }
+      ]
+    },
+    {
+      "character": "い",
+      "romaji": "i",
+      "script": "hiragana",
+      "row": "vowels",
+      "audio": "hiragana-i.mp3",
+      "exampleWords": [
+        {
+          "word": "いぬ",
+          "reading": "inu",
+          "meaning": "dog",
+          "dictionarySlug": "inu"
+        },
+        {
+          "word": "いえ",
+          "reading": "ie",
+          "meaning": "house",
+          "dictionarySlug": "ie"
+        },
+        {
+          "word": "いち",
+          "reading": "ichi",
+          "meaning": "one",
+          "dictionarySlug": "ichi"
+        }
+      ]
+    },
+    {
+      "character": "う",
+      "romaji": "u",
+      "script": "hiragana",
+      "row": "vowels",
+      "audio": "hiragana-u.mp3",
+      "exampleWords": [
+        {
+          "word": "うみ",
+          "reading": "umi",
+          "meaning": "sea",
+          "dictionarySlug": "umi"
+        },
+        {
+          "word": "うし",
+          "reading": "ushi",
+          "meaning": "cow",
+          "dictionarySlug": "ushi"
+        },
+        {
+          "word": "うた",
+          "reading": "uta",
+          "meaning": "song",
+          "dictionarySlug": "uta"
+        }
+      ]
+    },
+    {
+      "character": "え",
+      "romaji": "e",
+      "script": "hiragana",
+      "row": "vowels",
+      "audio": "hiragana-e.mp3",
+      "exampleWords": [
+        {
+          "word": "えき",
+          "reading": "eki",
+          "meaning": "station",
+          "dictionarySlug": "eki"
+        },
+        {
+          "word": "えん",
+          "reading": "en",
+          "meaning": "yen",
+          "dictionarySlug": "en"
+        },
+        {
+          "word": "えいご",
+          "reading": "eigo",
+          "meaning": "English",
+          "dictionarySlug": "eigo"
+        }
+      ]
+    },
+    {
+      "character": "お",
+      "romaji": "o",
+      "script": "hiragana",
+      "row": "vowels",
+      "audio": "hiragana-o.mp3",
+      "exampleWords": [
+        {
+          "word": "おと",
+          "reading": "oto",
+          "meaning": "sound",
+          "dictionarySlug": "oto"
+        },
+        {
+          "word": "おか",
+          "reading": "oka",
+          "meaning": "hill",
+          "dictionarySlug": "oka"
+        },
+        {
+          "word": "おちゃ",
+          "reading": "ocha",
+          "meaning": "tea",
+          "dictionarySlug": "ocha"
+        }
+      ]
+    },
+    {
+      "character": "か",
+      "romaji": "ka",
+      "script": "hiragana",
+      "row": "k",
+      "audio": "hiragana-ka.mp3",
+      "exampleWords": [
+        {
+          "word": "かさ",
+          "reading": "kasa",
+          "meaning": "umbrella",
+          "dictionarySlug": "kasa"
+        },
+        {
+          "word": "かお",
+          "reading": "kao",
+          "meaning": "face",
+          "dictionarySlug": "kao"
+        },
+        {
+          "word": "かぜ",
+          "reading": "kaze",
+          "meaning": "wind; cold",
+          "dictionarySlug": "kaze"
+        }
+      ]
+    },
+    {
+      "character": "き",
+      "romaji": "ki",
+      "script": "hiragana",
+      "row": "k",
+      "audio": "hiragana-ki.mp3",
+      "exampleWords": [
+        {
+          "word": "きく",
+          "reading": "kiku",
+          "meaning": "to listen; chrysanthemum",
+          "dictionarySlug": "kiku"
+        },
+        {
+          "word": "き",
+          "reading": "ki",
+          "meaning": "tree",
+          "dictionarySlug": "ki"
+        },
+        {
+          "word": "きた",
+          "reading": "kita",
+          "meaning": "north",
+          "dictionarySlug": "kita"
+        }
+      ]
+    },
+    {
+      "character": "く",
+      "romaji": "ku",
+      "script": "hiragana",
+      "row": "k",
+      "audio": "hiragana-ku.mp3",
+      "exampleWords": [
+        {
+          "word": "くつ",
+          "reading": "kutsu",
+          "meaning": "shoes",
+          "dictionarySlug": "kutsu"
+        },
+        {
+          "word": "くち",
+          "reading": "kuchi",
+          "meaning": "mouth",
+          "dictionarySlug": "kuchi"
+        },
+        {
+          "word": "くも",
+          "reading": "kumo",
+          "meaning": "cloud; spider",
+          "dictionarySlug": "kumo"
+        }
+      ]
+    },
+    {
+      "character": "け",
+      "romaji": "ke",
+      "script": "hiragana",
+      "row": "k",
+      "audio": "hiragana-ke.mp3",
+      "exampleWords": [
+        {
+          "word": "けさ",
+          "reading": "kesa",
+          "meaning": "this morning",
+          "dictionarySlug": "kesa"
+        },
+        {
+          "word": "けむり",
+          "reading": "kemuri",
+          "meaning": "smoke",
+          "dictionarySlug": "kemuri"
+        }
+      ]
+    },
+    {
+      "character": "こ",
+      "romaji": "ko",
+      "script": "hiragana",
+      "row": "k",
+      "audio": "hiragana-ko.mp3",
+      "exampleWords": [
+        {
+          "word": "こえ",
+          "reading": "koe",
+          "meaning": "voice",
+          "dictionarySlug": "koe"
+        },
+        {
+          "word": "ここ",
+          "reading": "koko",
+          "meaning": "here",
+          "dictionarySlug": "koko"
+        },
+        {
+          "word": "こども",
+          "reading": "kodomo",
+          "meaning": "child",
+          "dictionarySlug": "kodomo"
+        }
+      ]
+    },
+    {
+      "character": "さ",
+      "romaji": "sa",
+      "script": "hiragana",
+      "row": "s",
+      "audio": "hiragana-sa.mp3",
+      "exampleWords": [
+        {
+          "word": "さかな",
+          "reading": "sakana",
+          "meaning": "fish",
+          "dictionarySlug": "sakana"
+        },
+        {
+          "word": "さくら",
+          "reading": "sakura",
+          "meaning": "cherry blossom",
+          "dictionarySlug": "sakura"
+        },
+        {
+          "word": "さむい",
+          "reading": "samui",
+          "meaning": "cold",
+          "dictionarySlug": "samui"
+        }
+      ]
+    },
+    {
+      "character": "し",
+      "romaji": "shi",
+      "script": "hiragana",
+      "row": "s",
+      "audio": "hiragana-shi.mp3",
+      "exampleWords": [
+        {
+          "word": "しお",
+          "reading": "shio",
+          "meaning": "salt",
+          "dictionarySlug": "shio"
+        },
+        {
+          "word": "しろ",
+          "reading": "shiro",
+          "meaning": "white",
+          "dictionarySlug": "shiro"
+        },
+        {
+          "word": "しごと",
+          "reading": "shigoto",
+          "meaning": "work; job",
+          "dictionarySlug": "shigoto"
+        }
+      ]
+    },
+    {
+      "character": "す",
+      "romaji": "su",
+      "script": "hiragana",
+      "row": "s",
+      "audio": "hiragana-su.mp3",
+      "exampleWords": [
+        {
+          "word": "すし",
+          "reading": "sushi",
+          "meaning": "sushi",
+          "dictionarySlug": "sushi"
+        },
+        {
+          "word": "すき",
+          "reading": "suki",
+          "meaning": "like; fond of",
+          "dictionarySlug": "suki"
+        },
+        {
+          "word": "すこし",
+          "reading": "sukoshi",
+          "meaning": "a little",
+          "dictionarySlug": "sukoshi"
+        }
+      ]
+    },
+    {
+      "character": "せ",
+      "romaji": "se",
+      "script": "hiragana",
+      "row": "s",
+      "audio": "hiragana-se.mp3",
+      "exampleWords": [
+        {
+          "word": "せんせい",
+          "reading": "sensei",
+          "meaning": "teacher",
+          "dictionarySlug": "sensei"
+        },
+        {
+          "word": "せかい",
+          "reading": "sekai",
+          "meaning": "world",
+          "dictionarySlug": "sekai"
+        }
+      ]
+    },
+    {
+      "character": "そ",
+      "romaji": "so",
+      "script": "hiragana",
+      "row": "s",
+      "audio": "hiragana-so.mp3",
+      "exampleWords": [
+        {
+          "word": "そら",
+          "reading": "sora",
+          "meaning": "sky",
+          "dictionarySlug": "sora"
+        },
+        {
+          "word": "そと",
+          "reading": "soto",
+          "meaning": "outside",
+          "dictionarySlug": "soto"
+        },
+        {
+          "word": "そば",
+          "reading": "soba",
+          "meaning": "buckwheat noodles; beside",
+          "dictionarySlug": "soba"
+        }
+      ]
+    },
+    {
+      "character": "た",
+      "romaji": "ta",
+      "script": "hiragana",
+      "row": "t",
+      "audio": "hiragana-ta.mp3",
+      "exampleWords": [
+        {
+          "word": "たべる",
+          "reading": "taberu",
+          "meaning": "to eat",
+          "dictionarySlug": "taberu"
+        },
+        {
+          "word": "たかい",
+          "reading": "takai",
+          "meaning": "tall; expensive",
+          "dictionarySlug": "takai"
+        },
+        {
+          "word": "たまご",
+          "reading": "tamago",
+          "meaning": "egg",
+          "dictionarySlug": "tamago"
+        }
+      ]
+    },
+    {
+      "character": "ち",
+      "romaji": "chi",
+      "script": "hiragana",
+      "row": "t",
+      "audio": "hiragana-chi.mp3",
+      "exampleWords": [
+        {
+          "word": "ちず",
+          "reading": "chizu",
+          "meaning": "map",
+          "dictionarySlug": "chizu"
+        },
+        {
+          "word": "ちかい",
+          "reading": "chikai",
+          "meaning": "near",
+          "dictionarySlug": "chikai"
+        },
+        {
+          "word": "ちいさい",
+          "reading": "chiisai",
+          "meaning": "small",
+          "dictionarySlug": "chiisai"
+        }
+      ]
+    },
+    {
+      "character": "つ",
+      "romaji": "tsu",
+      "script": "hiragana",
+      "row": "t",
+      "audio": "hiragana-tsu.mp3",
+      "exampleWords": [
+        {
+          "word": "つき",
+          "reading": "tsuki",
+          "meaning": "moon; month",
+          "dictionarySlug": "tsuki"
+        },
+        {
+          "word": "つくえ",
+          "reading": "tsukue",
+          "meaning": "desk",
+          "dictionarySlug": "tsukue"
+        },
+        {
+          "word": "つよい",
+          "reading": "tsuyoi",
+          "meaning": "strong",
+          "dictionarySlug": "tsuyoi"
+        }
+      ]
+    },
+    {
+      "character": "て",
+      "romaji": "te",
+      "script": "hiragana",
+      "row": "t",
+      "audio": "hiragana-te.mp3",
+      "exampleWords": [
+        {
+          "word": "て",
+          "reading": "te",
+          "meaning": "hand",
+          "dictionarySlug": "te"
+        },
+        {
+          "word": "てがみ",
+          "reading": "tegami",
+          "meaning": "letter",
+          "dictionarySlug": "tegami"
+        },
+        {
+          "word": "てんき",
+          "reading": "tenki",
+          "meaning": "weather",
+          "dictionarySlug": "tenki"
+        }
+      ]
+    },
+    {
+      "character": "と",
+      "romaji": "to",
+      "script": "hiragana",
+      "row": "t",
+      "audio": "hiragana-to.mp3",
+      "exampleWords": [
+        {
+          "word": "とけい",
+          "reading": "tokei",
+          "meaning": "clock; watch",
+          "dictionarySlug": "tokei"
+        },
+        {
+          "word": "とり",
+          "reading": "tori",
+          "meaning": "bird",
+          "dictionarySlug": "tori"
+        },
+        {
+          "word": "ともだち",
+          "reading": "tomodachi",
+          "meaning": "friend",
+          "dictionarySlug": "tomodachi"
+        }
+      ]
+    },
+    {
+      "character": "な",
+      "romaji": "na",
+      "script": "hiragana",
+      "row": "n",
+      "audio": "hiragana-na.mp3",
+      "exampleWords": [
+        {
+          "word": "なつ",
+          "reading": "natsu",
+          "meaning": "summer",
+          "dictionarySlug": "natsu"
+        },
+        {
+          "word": "なまえ",
+          "reading": "namae",
+          "meaning": "name",
+          "dictionarySlug": "namae"
+        },
+        {
+          "word": "なか",
+          "reading": "naka",
+          "meaning": "inside",
+          "dictionarySlug": "naka"
+        }
+      ]
+    },
+    {
+      "character": "に",
+      "romaji": "ni",
+      "script": "hiragana",
+      "row": "n",
+      "audio": "hiragana-ni.mp3",
+      "exampleWords": [
+        {
+          "word": "にく",
+          "reading": "niku",
+          "meaning": "meat",
+          "dictionarySlug": "niku"
+        },
+        {
+          "word": "にほん",
+          "reading": "nihon",
+          "meaning": "Japan",
+          "dictionarySlug": "nihon"
+        },
+        {
+          "word": "にわ",
+          "reading": "niwa",
+          "meaning": "garden",
+          "dictionarySlug": "niwa"
+        }
+      ]
+    },
+    {
+      "character": "ぬ",
+      "romaji": "nu",
+      "script": "hiragana",
+      "row": "n",
+      "audio": "hiragana-nu.mp3",
+      "exampleWords": [
+        {
+          "word": "ぬの",
+          "reading": "nuno",
+          "meaning": "cloth",
+          "dictionarySlug": "nuno"
+        },
+        {
+          "word": "ぬる",
+          "reading": "nuru",
+          "meaning": "to paint; to varnish",
+          "dictionarySlug": "nuru"
+        }
+      ]
+    },
+    {
+      "character": "ね",
+      "romaji": "ne",
+      "script": "hiragana",
+      "row": "n",
+      "audio": "hiragana-ne.mp3",
+      "exampleWords": [
+        {
+          "word": "ねこ",
+          "reading": "neko",
+          "meaning": "cat",
+          "dictionarySlug": "neko"
+        },
+        {
+          "word": "ねる",
+          "reading": "neru",
+          "meaning": "to sleep",
+          "dictionarySlug": "neru"
+        }
+      ]
+    },
+    {
+      "character": "の",
+      "romaji": "no",
+      "script": "hiragana",
+      "row": "n",
+      "audio": "hiragana-no.mp3",
+      "exampleWords": [
+        {
+          "word": "のむ",
+          "reading": "nomu",
+          "meaning": "to drink",
+          "dictionarySlug": "nomu"
+        },
+        {
+          "word": "のり",
+          "reading": "nori",
+          "meaning": "seaweed",
+          "dictionarySlug": "nori"
+        }
+      ]
+    },
+    {
+      "character": "は",
+      "romaji": "ha",
+      "script": "hiragana",
+      "row": "h",
+      "audio": "hiragana-ha.mp3",
+      "exampleWords": [
+        {
+          "word": "はな",
+          "reading": "hana",
+          "meaning": "flower; nose",
+          "dictionarySlug": "hana"
+        },
+        {
+          "word": "はし",
+          "reading": "hashi",
+          "meaning": "bridge; chopsticks",
+          "dictionarySlug": "hashi"
+        },
+        {
+          "word": "はやい",
+          "reading": "hayai",
+          "meaning": "fast; early",
+          "dictionarySlug": "hayai"
+        }
+      ]
+    },
+    {
+      "character": "ひ",
+      "romaji": "hi",
+      "script": "hiragana",
+      "row": "h",
+      "audio": "hiragana-hi.mp3",
+      "exampleWords": [
+        {
+          "word": "ひ",
+          "reading": "hi",
+          "meaning": "fire; day",
+          "dictionarySlug": "hi"
+        },
+        {
+          "word": "ひこうき",
+          "reading": "hikouki",
+          "meaning": "airplane",
+          "dictionarySlug": "hikouki"
+        },
+        {
+          "word": "ひる",
+          "reading": "hiru",
+          "meaning": "noon",
+          "dictionarySlug": "hiru"
+        }
+      ]
+    },
+    {
+      "character": "ふ",
+      "romaji": "fu",
+      "script": "hiragana",
+      "row": "h",
+      "audio": "hiragana-fu.mp3",
+      "exampleWords": [
+        {
+          "word": "ふね",
+          "reading": "fune",
+          "meaning": "ship; boat",
+          "dictionarySlug": "fune"
+        },
+        {
+          "word": "ふゆ",
+          "reading": "fuyu",
+          "meaning": "winter",
+          "dictionarySlug": "fuyu"
+        },
+        {
+          "word": "ふく",
+          "reading": "fuku",
+          "meaning": "clothes; to blow",
+          "dictionarySlug": "fuku"
+        }
+      ]
+    },
+    {
+      "character": "へ",
+      "romaji": "he",
+      "script": "hiragana",
+      "row": "h",
+      "audio": "hiragana-he.mp3",
+      "exampleWords": [
+        {
+          "word": "へた",
+          "reading": "heta",
+          "meaning": "unskilled",
+          "dictionarySlug": "heta"
+        },
+        {
+          "word": "へや",
+          "reading": "heya",
+          "meaning": "room",
+          "dictionarySlug": "heya"
+        }
+      ]
+    },
+    {
+      "character": "ほ",
+      "romaji": "ho",
+      "script": "hiragana",
+      "row": "h",
+      "audio": "hiragana-ho.mp3",
+      "exampleWords": [
+        {
+          "word": "ほん",
+          "reading": "hon",
+          "meaning": "book",
+          "dictionarySlug": "hon"
+        },
+        {
+          "word": "ほし",
+          "reading": "hoshi",
+          "meaning": "star",
+          "dictionarySlug": "hoshi"
+        },
+        {
+          "word": "ほんとう",
+          "reading": "hontou",
+          "meaning": "truth; really",
+          "dictionarySlug": "hontou"
+        }
+      ]
+    },
+    {
+      "character": "ま",
+      "romaji": "ma",
+      "script": "hiragana",
+      "row": "m",
+      "audio": "hiragana-ma.mp3",
+      "exampleWords": [
+        {
+          "word": "まち",
+          "reading": "machi",
+          "meaning": "town",
+          "dictionarySlug": "machi"
+        },
+        {
+          "word": "まど",
+          "reading": "mado",
+          "meaning": "window",
+          "dictionarySlug": "mado"
+        },
+        {
+          "word": "まつ",
+          "reading": "matsu",
+          "meaning": "pine tree; to wait",
+          "dictionarySlug": "matsu"
+        }
+      ]
+    },
+    {
+      "character": "み",
+      "romaji": "mi",
+      "script": "hiragana",
+      "row": "m",
+      "audio": "hiragana-mi.mp3",
+      "exampleWords": [
+        {
+          "word": "みず",
+          "reading": "mizu",
+          "meaning": "water",
+          "dictionarySlug": "mizu"
+        },
+        {
+          "word": "みち",
+          "reading": "michi",
+          "meaning": "road; way",
+          "dictionarySlug": "michi"
+        },
+        {
+          "word": "みる",
+          "reading": "miru",
+          "meaning": "to see",
+          "dictionarySlug": "miru"
+        }
+      ]
+    },
+    {
+      "character": "む",
+      "romaji": "mu",
+      "script": "hiragana",
+      "row": "m",
+      "audio": "hiragana-mu.mp3",
+      "exampleWords": [
+        {
+          "word": "むし",
+          "reading": "mushi",
+          "meaning": "insect",
+          "dictionarySlug": "mushi"
+        },
+        {
+          "word": "むずかしい",
+          "reading": "muzukashii",
+          "meaning": "difficult",
+          "dictionarySlug": "muzukashii"
+        }
+      ]
+    },
+    {
+      "character": "め",
+      "romaji": "me",
+      "script": "hiragana",
+      "row": "m",
+      "audio": "hiragana-me.mp3",
+      "exampleWords": [
+        {
+          "word": "め",
+          "reading": "me",
+          "meaning": "eye",
+          "dictionarySlug": "me"
+        },
+        {
+          "word": "めがね",
+          "reading": "megane",
+          "meaning": "glasses",
+          "dictionarySlug": "megane"
+        }
+      ]
+    },
+    {
+      "character": "も",
+      "romaji": "mo",
+      "script": "hiragana",
+      "row": "m",
+      "audio": "hiragana-mo.mp3",
+      "exampleWords": [
+        {
+          "word": "もり",
+          "reading": "mori",
+          "meaning": "forest",
+          "dictionarySlug": "mori"
+        },
+        {
+          "word": "もん",
+          "reading": "mon",
+          "meaning": "gate",
+          "dictionarySlug": "mon"
+        },
+        {
+          "word": "もっと",
+          "reading": "motto",
+          "meaning": "more",
+          "dictionarySlug": "motto"
+        }
+      ]
+    },
+    {
+      "character": "や",
+      "romaji": "ya",
+      "script": "hiragana",
+      "row": "y",
+      "audio": "hiragana-ya.mp3",
+      "exampleWords": [
+        {
+          "word": "やま",
+          "reading": "yama",
+          "meaning": "mountain",
+          "dictionarySlug": "yama"
+        },
+        {
+          "word": "やさい",
+          "reading": "yasai",
+          "meaning": "vegetable",
+          "dictionarySlug": "yasai"
+        },
+        {
+          "word": "やすい",
+          "reading": "yasui",
+          "meaning": "cheap",
+          "dictionarySlug": "yasui"
+        }
+      ]
+    },
+    {
+      "character": "ゆ",
+      "romaji": "yu",
+      "script": "hiragana",
+      "row": "y",
+      "audio": "hiragana-yu.mp3",
+      "exampleWords": [
+        {
+          "word": "ゆき",
+          "reading": "yuki",
+          "meaning": "snow",
+          "dictionarySlug": "yuki"
+        },
+        {
+          "word": "ゆめ",
+          "reading": "yume",
+          "meaning": "dream",
+          "dictionarySlug": "yume"
+        }
+      ]
+    },
+    {
+      "character": "よ",
+      "romaji": "yo",
+      "script": "hiragana",
+      "row": "y",
+      "audio": "hiragana-yo.mp3",
+      "exampleWords": [
+        {
+          "word": "よる",
+          "reading": "yoru",
+          "meaning": "night",
+          "dictionarySlug": "yoru"
+        },
+        {
+          "word": "よむ",
+          "reading": "yomu",
+          "meaning": "to read",
+          "dictionarySlug": "yomu"
+        },
+        {
+          "word": "よこ",
+          "reading": "yoko",
+          "meaning": "beside; horizontal",
+          "dictionarySlug": "yoko"
+        }
+      ]
+    },
+    {
+      "character": "ら",
+      "romaji": "ra",
+      "script": "hiragana",
+      "row": "r",
+      "audio": "hiragana-ra.mp3",
+      "exampleWords": [
+        {
+          "word": "らく",
+          "reading": "raku",
+          "meaning": "comfort; ease",
+          "dictionarySlug": "raku"
+        },
+        {
+          "word": "らいねん",
+          "reading": "rainen",
+          "meaning": "next year",
+          "dictionarySlug": "rainen"
+        }
+      ]
+    },
+    {
+      "character": "り",
+      "romaji": "ri",
+      "script": "hiragana",
+      "row": "r",
+      "audio": "hiragana-ri.mp3",
+      "exampleWords": [
+        {
+          "word": "りす",
+          "reading": "risu",
+          "meaning": "squirrel",
+          "dictionarySlug": "risu"
+        },
+        {
+          "word": "りんご",
+          "reading": "ringo",
+          "meaning": "apple",
+          "dictionarySlug": "ringo"
+        },
+        {
+          "word": "りょこう",
+          "reading": "ryokou",
+          "meaning": "travel",
+          "dictionarySlug": "ryokou"
+        }
+      ]
+    },
+    {
+      "character": "る",
+      "romaji": "ru",
+      "script": "hiragana",
+      "row": "r",
+      "audio": "hiragana-ru.mp3",
+      "exampleWords": [
+        {
+          "word": "るす",
+          "reading": "rusu",
+          "meaning": "absence",
+          "dictionarySlug": "rusu"
+        },
+        {
+          "word": "るい",
+          "reading": "rui",
+          "meaning": "kind; category",
+          "dictionarySlug": "rui"
+        }
+      ]
+    },
+    {
+      "character": "れ",
+      "romaji": "re",
+      "script": "hiragana",
+      "row": "r",
+      "audio": "hiragana-re.mp3",
+      "exampleWords": [
+        {
+          "word": "れきし",
+          "reading": "rekishi",
+          "meaning": "history",
+          "dictionarySlug": "rekishi"
+        },
+        {
+          "word": "れい",
+          "reading": "rei",
+          "meaning": "example; zero",
+          "dictionarySlug": "rei"
+        }
+      ]
+    },
+    {
+      "character": "ろ",
+      "romaji": "ro",
+      "script": "hiragana",
+      "row": "r",
+      "audio": "hiragana-ro.mp3",
+      "exampleWords": [
+        {
+          "word": "ろく",
+          "reading": "roku",
+          "meaning": "six",
+          "dictionarySlug": "roku"
+        },
+        {
+          "word": "ろうそく",
+          "reading": "rousoku",
+          "meaning": "candle",
+          "dictionarySlug": "rousoku"
+        }
+      ]
+    },
+    {
+      "character": "わ",
+      "romaji": "wa",
+      "script": "hiragana",
+      "row": "w",
+      "audio": "hiragana-wa.mp3",
+      "exampleWords": [
+        {
+          "word": "わかる",
+          "reading": "wakaru",
+          "meaning": "to understand",
+          "dictionarySlug": "wakaru"
+        },
+        {
+          "word": "わたし",
+          "reading": "watashi",
+          "meaning": "I; me",
+          "dictionarySlug": "watashi"
+        }
+      ]
+    },
+    {
+      "character": "を",
+      "romaji": "wo",
+      "script": "hiragana",
+      "row": "w",
+      "audio": "hiragana-wo.mp3",
+      "exampleWords": [
+        {
+          "word": "を",
+          "reading": "wo",
+          "meaning": "object marker particle",
+          "dictionarySlug": "wo"
+        },
+        {
+          "word": "をと",
+          "reading": "oto",
+          "meaning": "sound",
+          "dictionarySlug": "oto"
+        }
+      ]
+    },
+    {
+      "character": "ん",
+      "romaji": "n",
+      "script": "hiragana",
+      "row": "special",
+      "audio": "hiragana-n.mp3",
+      "exampleWords": [
+        {
+          "word": "ほん",
+          "reading": "hon",
+          "meaning": "book",
+          "dictionarySlug": "hon"
+        },
+        {
+          "word": "せんせい",
+          "reading": "sensei",
+          "meaning": "teacher",
+          "dictionarySlug": "sensei"
+        },
+        {
+          "word": "にほん",
+          "reading": "nihon",
+          "meaning": "Japan",
+          "dictionarySlug": "nihon"
+        }
+      ]
+    },
+    {
+      "character": "が",
+      "romaji": "ga",
+      "script": "hiragana",
+      "row": "g",
+      "audio": "hiragana-ga.mp3",
+      "exampleWords": [
+        {
+          "word": "がっこう",
+          "reading": "gakkou",
+          "meaning": "school",
+          "dictionarySlug": "gakkou"
+        },
+        {
+          "word": "がくせい",
+          "reading": "gakusei",
+          "meaning": "student",
+          "dictionarySlug": "gakusei"
+        }
+      ]
+    },
+    {
+      "character": "ぎ",
+      "romaji": "gi",
+      "script": "hiragana",
+      "row": "g",
+      "audio": "hiragana-gi.mp3",
+      "exampleWords": [
+        {
+          "word": "ぎん",
+          "reading": "gin",
+          "meaning": "silver",
+          "dictionarySlug": "gin"
+        },
+        {
+          "word": "ぎゅうにく",
+          "reading": "gyuuniku",
+          "meaning": "beef",
+          "dictionarySlug": "gyuuniku"
+        }
+      ]
+    },
+    {
+      "character": "ぐ",
+      "romaji": "gu",
+      "script": "hiragana",
+      "row": "g",
+      "audio": "hiragana-gu.mp3",
+      "exampleWords": [
+        {
+          "word": "ぐあい",
+          "reading": "guai",
+          "meaning": "condition; health",
+          "dictionarySlug": "guai"
+        }
+      ]
+    },
+    {
+      "character": "げ",
+      "romaji": "ge",
+      "script": "hiragana",
+      "row": "g",
+      "audio": "hiragana-ge.mp3",
+      "exampleWords": [
+        {
+          "word": "げんき",
+          "reading": "genki",
+          "meaning": "healthy; energetic",
+          "dictionarySlug": "genki"
+        },
+        {
+          "word": "げんかん",
+          "reading": "genkan",
+          "meaning": "entryway",
+          "dictionarySlug": "genkan"
+        }
+      ]
+    },
+    {
+      "character": "ご",
+      "romaji": "go",
+      "script": "hiragana",
+      "row": "g",
+      "audio": "hiragana-go.mp3",
+      "exampleWords": [
+        {
+          "word": "ごはん",
+          "reading": "gohan",
+          "meaning": "rice; meal",
+          "dictionarySlug": "gohan"
+        },
+        {
+          "word": "ごご",
+          "reading": "gogo",
+          "meaning": "afternoon",
+          "dictionarySlug": "gogo"
+        }
+      ]
+    },
+    {
+      "character": "ざ",
+      "romaji": "za",
+      "script": "hiragana",
+      "row": "z",
+      "audio": "hiragana-za.mp3",
+      "exampleWords": [
+        {
+          "word": "ざっし",
+          "reading": "zasshi",
+          "meaning": "magazine",
+          "dictionarySlug": "zasshi"
+        }
+      ]
+    },
+    {
+      "character": "じ",
+      "romaji": "ji",
+      "script": "hiragana",
+      "row": "z",
+      "audio": "hiragana-ji.mp3",
+      "exampleWords": [
+        {
+          "word": "じかん",
+          "reading": "jikan",
+          "meaning": "time",
+          "dictionarySlug": "jikan"
+        },
+        {
+          "word": "じしょ",
+          "reading": "jisho",
+          "meaning": "dictionary",
+          "dictionarySlug": "jisho"
+        },
+        {
+          "word": "じてんしゃ",
+          "reading": "jitensha",
+          "meaning": "bicycle",
+          "dictionarySlug": "jitensha"
+        }
+      ]
+    },
+    {
+      "character": "ず",
+      "romaji": "zu",
+      "script": "hiragana",
+      "row": "z",
+      "audio": "hiragana-zu.mp3",
+      "exampleWords": [
+        {
+          "word": "ず",
+          "reading": "zu",
+          "meaning": "diagram; figure",
+          "dictionarySlug": "zu"
+        },
+        {
+          "word": "ずぼん",
+          "reading": "zubon",
+          "meaning": "trousers",
+          "dictionarySlug": "zubon"
+        }
+      ]
+    },
+    {
+      "character": "ぜ",
+      "romaji": "ze",
+      "script": "hiragana",
+      "row": "z",
+      "audio": "hiragana-ze.mp3",
+      "exampleWords": [
+        {
+          "word": "ぜんぶ",
+          "reading": "zenbu",
+          "meaning": "all",
+          "dictionarySlug": "zenbu"
+        }
+      ]
+    },
+    {
+      "character": "ぞ",
+      "romaji": "zo",
+      "script": "hiragana",
+      "row": "z",
+      "audio": "hiragana-zo.mp3",
+      "exampleWords": [
+        {
+          "word": "ぞう",
+          "reading": "zou",
+          "meaning": "elephant",
+          "dictionarySlug": "zou"
+        },
+        {
+          "word": "ぞっこん",
+          "reading": "zokkon",
+          "meaning": "deeply in love",
+          "dictionarySlug": "zokkon"
+        }
+      ]
+    },
+    {
+      "character": "だ",
+      "romaji": "da",
+      "script": "hiragana",
+      "row": "d",
+      "audio": "hiragana-da.mp3",
+      "exampleWords": [
+        {
+          "word": "だいがく",
+          "reading": "daigaku",
+          "meaning": "university",
+          "dictionarySlug": "daigaku"
+        },
+        {
+          "word": "だいじょうぶ",
+          "reading": "daijoubu",
+          "meaning": "okay; all right",
+          "dictionarySlug": "daijoubu"
+        }
+      ]
+    },
+    {
+      "character": "ぢ",
+      "romaji": "di",
+      "script": "hiragana",
+      "row": "d",
+      "audio": "hiragana-di.mp3",
+      "exampleWords": [
+        {
+          "word": "ちから",
+          "reading": "chikara",
+          "meaning": "power; strength",
+          "dictionarySlug": "chikara"
+        }
+      ]
+    },
+    {
+      "character": "づ",
+      "romaji": "du",
+      "script": "hiragana",
+      "row": "d",
+      "audio": "hiragana-du.mp3",
+      "exampleWords": [
+        {
+          "word": "づつう",
+          "reading": "zutsuu",
+          "meaning": "headache",
+          "dictionarySlug": "zutsuu"
+        }
+      ]
+    },
+    {
+      "character": "で",
+      "romaji": "de",
+      "script": "hiragana",
+      "row": "d",
+      "audio": "hiragana-de.mp3",
+      "exampleWords": [
+        {
+          "word": "でんわ",
+          "reading": "denwa",
+          "meaning": "telephone",
+          "dictionarySlug": "denwa"
+        },
+        {
+          "word": "でんき",
+          "reading": "denki",
+          "meaning": "electricity",
+          "dictionarySlug": "denki"
+        }
+      ]
+    },
+    {
+      "character": "ど",
+      "romaji": "do",
+      "script": "hiragana",
+      "row": "d",
+      "audio": "hiragana-do.mp3",
+      "exampleWords": [
+        {
+          "word": "どうぶつ",
+          "reading": "doubutsu",
+          "meaning": "animal",
+          "dictionarySlug": "doubutsu"
+        },
+        {
+          "word": "どこ",
+          "reading": "doko",
+          "meaning": "where",
+          "dictionarySlug": "doko"
+        }
+      ]
+    },
+    {
+      "character": "ば",
+      "romaji": "ba",
+      "script": "hiragana",
+      "row": "b",
+      "audio": "hiragana-ba.mp3",
+      "exampleWords": [
+        {
+          "word": "ばしょ",
+          "reading": "basho",
+          "meaning": "place",
+          "dictionarySlug": "basho"
+        },
+        {
+          "word": "ばん",
+          "reading": "ban",
+          "meaning": "evening; counter for orders",
+          "dictionarySlug": "ban"
+        }
+      ]
+    },
+    {
+      "character": "び",
+      "romaji": "bi",
+      "script": "hiragana",
+      "row": "b",
+      "audio": "hiragana-bi.mp3",
+      "exampleWords": [
+        {
+          "word": "びょういん",
+          "reading": "byouin",
+          "meaning": "hospital",
+          "dictionarySlug": "byouin"
+        },
+        {
+          "word": "びる",
+          "reading": "biru",
+          "meaning": "building",
+          "dictionarySlug": "biru"
+        }
+      ]
+    },
+    {
+      "character": "ぶ",
+      "romaji": "bu",
+      "script": "hiragana",
+      "row": "b",
+      "audio": "hiragana-bu.mp3",
+      "exampleWords": [
+        {
+          "word": "ぶた",
+          "reading": "buta",
+          "meaning": "pig",
+          "dictionarySlug": "buta"
+        },
+        {
+          "word": "ぶんぽう",
+          "reading": "bunpou",
+          "meaning": "grammar",
+          "dictionarySlug": "bunpou"
+        }
+      ]
+    },
+    {
+      "character": "べ",
+      "romaji": "be",
+      "script": "hiragana",
+      "row": "b",
+      "audio": "hiragana-be.mp3",
+      "exampleWords": [
+        {
+          "word": "べんきょう",
+          "reading": "benkyou",
+          "meaning": "study",
+          "dictionarySlug": "benkyou"
+        },
+        {
+          "word": "べんり",
+          "reading": "benri",
+          "meaning": "convenient",
+          "dictionarySlug": "benri"
+        }
+      ]
+    },
+    {
+      "character": "ぼ",
+      "romaji": "bo",
+      "script": "hiragana",
+      "row": "b",
+      "audio": "hiragana-bo.mp3",
+      "exampleWords": [
+        {
+          "word": "ぼく",
+          "reading": "boku",
+          "meaning": "I (male)",
+          "dictionarySlug": "boku"
+        },
+        {
+          "word": "ぼうし",
+          "reading": "boushi",
+          "meaning": "hat",
+          "dictionarySlug": "boushi"
+        }
+      ]
+    },
+    {
+      "character": "ぱ",
+      "romaji": "pa",
+      "script": "hiragana",
+      "row": "p",
+      "audio": "hiragana-pa.mp3",
+      "exampleWords": [
+        {
+          "word": "ぱん",
+          "reading": "pan",
+          "meaning": "bread",
+          "dictionarySlug": "pan"
+        },
+        {
+          "word": "ぱすぽーと",
+          "reading": "pasupooto",
+          "meaning": "passport",
+          "dictionarySlug": "pasupooto"
+        }
+      ]
+    },
+    {
+      "character": "ぴ",
+      "romaji": "pi",
+      "script": "hiragana",
+      "row": "p",
+      "audio": "hiragana-pi.mp3",
+      "exampleWords": [
+        {
+          "word": "ぴあの",
+          "reading": "piano",
+          "meaning": "piano",
+          "dictionarySlug": "piano"
+        },
+        {
+          "word": "ぴくるす",
+          "reading": "pikurusu",
+          "meaning": "picnic",
+          "dictionarySlug": "pikurusu"
+        }
+      ]
+    },
+    {
+      "character": "ぷ",
+      "romaji": "pu",
+      "script": "hiragana",
+      "row": "p",
+      "audio": "hiragana-pu.mp3",
+      "exampleWords": [
+        {
+          "word": "ぷーる",
+          "reading": "puuru",
+          "meaning": "pool",
+          "dictionarySlug": "puuru"
+        }
+      ]
+    },
+    {
+      "character": "ぺ",
+      "romaji": "pe",
+      "script": "hiragana",
+      "row": "p",
+      "audio": "hiragana-pe.mp3",
+      "exampleWords": [
+        {
+          "word": "ぺん",
+          "reading": "pen",
+          "meaning": "pen",
+          "dictionarySlug": "pen"
+        },
+        {
+          "word": "ぺこぺこ",
+          "reading": "peko peko",
+          "meaning": "starving",
+          "dictionarySlug": "pekopeko"
+        }
+      ]
+    },
+    {
+      "character": "ぽ",
+      "romaji": "po",
+      "script": "hiragana",
+      "row": "p",
+      "audio": "hiragana-po.mp3",
+      "exampleWords": [
+        {
+          "word": "ぽけっと",
+          "reading": "poketto",
+          "meaning": "pocket",
+          "dictionarySlug": "poketto"
+        },
+        {
+          "word": "ぽすと",
+          "reading": "posuto",
+          "meaning": "post; mail",
+          "dictionarySlug": "posuto"
+        }
+      ]
+    },
+    {
+      "character": "きゃ",
+      "romaji": "kya",
+      "script": "hiragana",
+      "row": "ky",
+      "audio": "hiragana-kya.mp3",
+      "exampleWords": [
+        {
+          "word": "きゃく",
+          "reading": "kyaku",
+          "meaning": "guest; customer",
+          "dictionarySlug": "kyaku"
+        },
+        {
+          "word": "きゃりー",
+          "reading": "kyarii",
+          "meaning": "curry",
+          "dictionarySlug": "kyarii"
+        }
+      ]
+    },
+    {
+      "character": "きゅ",
+      "romaji": "kyu",
+      "script": "hiragana",
+      "row": "ky",
+      "audio": "hiragana-kyu.mp3",
+      "exampleWords": [
+        {
+          "word": "きゅう",
+          "reading": "kyuu",
+          "meaning": "nine; emergency",
+          "dictionarySlug": "kyuu"
+        },
+        {
+          "word": "きゅうり",
+          "reading": "kyuuri",
+          "meaning": "cucumber",
+          "dictionarySlug": "kyuuri"
+        }
+      ]
+    },
+    {
+      "character": "きょ",
+      "romaji": "kyo",
+      "script": "hiragana",
+      "row": "ky",
+      "audio": "hiragana-kyo.mp3",
+      "exampleWords": [
+        {
+          "word": "きょう",
+          "reading": "kyou",
+          "meaning": "today",
+          "dictionarySlug": "kyou"
+        },
+        {
+          "word": "きょうしつ",
+          "reading": "kyoushitsu",
+          "meaning": "classroom",
+          "dictionarySlug": "kyoushitsu"
+        }
+      ]
+    },
+    {
+      "character": "ぎゃ",
+      "romaji": "gya",
+      "script": "hiragana",
+      "row": "gy",
+      "audio": "hiragana-gya.mp3",
+      "exampleWords": [
+        {
+          "word": "ぎゃく",
+          "reading": "gyaku",
+          "meaning": "reverse; opposite",
+          "dictionarySlug": "gyaku"
+        }
+      ]
+    },
+    {
+      "character": "ぎゅ",
+      "romaji": "gyu",
+      "script": "hiragana",
+      "row": "gy",
+      "audio": "hiragana-gyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ぎゅうにゅう",
+          "reading": "gyuunyuu",
+          "meaning": "milk",
+          "dictionarySlug": "gyuunyuu"
+        }
+      ]
+    },
+    {
+      "character": "ぎょ",
+      "romaji": "gyo",
+      "script": "hiragana",
+      "row": "gy",
+      "audio": "hiragana-gyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ぎょうざ",
+          "reading": "gyouza",
+          "meaning": "dumpling",
+          "dictionarySlug": "gyouza"
+        }
+      ]
+    },
+    {
+      "character": "しゃ",
+      "romaji": "sha",
+      "script": "hiragana",
+      "row": "sh",
+      "audio": "hiragana-sha.mp3",
+      "exampleWords": [
+        {
+          "word": "しゃしん",
+          "reading": "shashin",
+          "meaning": "photograph",
+          "dictionarySlug": "shashin"
+        },
+        {
+          "word": "しゃべる",
+          "reading": "shaberu",
+          "meaning": "to chat",
+          "dictionarySlug": "shaberu"
+        }
+      ]
+    },
+    {
+      "character": "しゅ",
+      "romaji": "shu",
+      "script": "hiragana",
+      "row": "sh",
+      "audio": "hiragana-shu.mp3",
+      "exampleWords": [
+        {
+          "word": "しゅくだい",
+          "reading": "shukudai",
+          "meaning": "homework",
+          "dictionarySlug": "shukudai"
+        },
+        {
+          "word": "しゅみ",
+          "reading": "shumi",
+          "meaning": "hobby",
+          "dictionarySlug": "shumi"
+        }
+      ]
+    },
+    {
+      "character": "しょ",
+      "romaji": "sho",
+      "script": "hiragana",
+      "row": "sh",
+      "audio": "hiragana-sho.mp3",
+      "exampleWords": [
+        {
+          "word": "しょうゆ",
+          "reading": "shouyu",
+          "meaning": "soy sauce",
+          "dictionarySlug": "shouyu"
+        },
+        {
+          "word": "しょうがっこう",
+          "reading": "shougakkou",
+          "meaning": "elementary school",
+          "dictionarySlug": "shougakkou"
+        }
+      ]
+    },
+    {
+      "character": "じゃ",
+      "romaji": "ja",
+      "script": "hiragana",
+      "row": "j",
+      "audio": "hiragana-ja.mp3",
+      "exampleWords": [
+        {
+          "word": "じゃま",
+          "reading": "jama",
+          "meaning": "hindrance",
+          "dictionarySlug": "jama"
+        },
+        {
+          "word": "じゃがいも",
+          "reading": "jagaimo",
+          "meaning": "potato",
+          "dictionarySlug": "jagaimo"
+        }
+      ]
+    },
+    {
+      "character": "じゅ",
+      "romaji": "ju",
+      "script": "hiragana",
+      "row": "j",
+      "audio": "hiragana-ju.mp3",
+      "exampleWords": [
+        {
+          "word": "じゅう",
+          "reading": "juu",
+          "meaning": "ten",
+          "dictionarySlug": "juu"
+        },
+        {
+          "word": "じゅぎょう",
+          "reading": "jugyou",
+          "meaning": "class; lesson",
+          "dictionarySlug": "jugyou"
+        }
+      ]
+    },
+    {
+      "character": "じょ",
+      "romaji": "jo",
+      "script": "hiragana",
+      "row": "j",
+      "audio": "hiragana-jo.mp3",
+      "exampleWords": [
+        {
+          "word": "じょうず",
+          "reading": "jouzu",
+          "meaning": "skillful",
+          "dictionarySlug": "jouzu"
+        },
+        {
+          "word": "じょうほう",
+          "reading": "jouhou",
+          "meaning": "information",
+          "dictionarySlug": "jouhou"
+        }
+      ]
+    },
+    {
+      "character": "ちゃ",
+      "romaji": "cha",
+      "script": "hiragana",
+      "row": "ch",
+      "audio": "hiragana-cha.mp3",
+      "exampleWords": [
+        {
+          "word": "ちゃいろ",
+          "reading": "chairo",
+          "meaning": "brown",
+          "dictionarySlug": "chairo"
+        },
+        {
+          "word": "ちゃわん",
+          "reading": "chawan",
+          "meaning": "rice bowl",
+          "dictionarySlug": "chawan"
+        }
+      ]
+    },
+    {
+      "character": "ちゅ",
+      "romaji": "chu",
+      "script": "hiragana",
+      "row": "ch",
+      "audio": "hiragana-chu.mp3",
+      "exampleWords": [
+        {
+          "word": "ちゅう",
+          "reading": "chuu",
+          "meaning": "middle; inside",
+          "dictionarySlug": "chuu"
+        },
+        {
+          "word": "ちゅうごく",
+          "reading": "chuugoku",
+          "meaning": "China",
+          "dictionarySlug": "chuugoku"
+        }
+      ]
+    },
+    {
+      "character": "ちょ",
+      "romaji": "cho",
+      "script": "hiragana",
+      "row": "ch",
+      "audio": "hiragana-cho.mp3",
+      "exampleWords": [
+        {
+          "word": "ちょうど",
+          "reading": "choudo",
+          "meaning": "exactly",
+          "dictionarySlug": "choudo"
+        },
+        {
+          "word": "ちょうちょ",
+          "reading": "choucho",
+          "meaning": "butterfly",
+          "dictionarySlug": "choucho"
+        }
+      ]
+    },
+    {
+      "character": "にゃ",
+      "romaji": "nya",
+      "script": "hiragana",
+      "row": "ny",
+      "audio": "hiragana-nya.mp3",
+      "exampleWords": [
+        {
+          "word": "にゃん",
+          "reading": "nyan",
+          "meaning": "meow",
+          "dictionarySlug": "nyan"
+        }
+      ]
+    },
+    {
+      "character": "にゅ",
+      "romaji": "nyu",
+      "script": "hiragana",
+      "row": "ny",
+      "audio": "hiragana-nyu.mp3",
+      "exampleWords": [
+        {
+          "word": "にゅうがく",
+          "reading": "nyuugaku",
+          "meaning": "school admission",
+          "dictionarySlug": "nyuugaku"
+        }
+      ]
+    },
+    {
+      "character": "にょ",
+      "romaji": "nyo",
+      "script": "hiragana",
+      "row": "ny",
+      "audio": "hiragana-nyo.mp3",
+      "exampleWords": [
+        {
+          "word": "にょろにょろ",
+          "reading": "nyoronyoro",
+          "meaning": "wiggling",
+          "dictionarySlug": "nyoronyoro"
+        }
+      ]
+    },
+    {
+      "character": "ひゃ",
+      "romaji": "hya",
+      "script": "hiragana",
+      "row": "hy",
+      "audio": "hiragana-hya.mp3",
+      "exampleWords": [
+        {
+          "word": "ひゃく",
+          "reading": "hyaku",
+          "meaning": "hundred",
+          "dictionarySlug": "hyaku"
+        },
+        {
+          "word": "ひゃっはー",
+          "reading": "hyahhaa",
+          "meaning": "exclamation of effort",
+          "dictionarySlug": "hyahhaa"
+        }
+      ]
+    },
+    {
+      "character": "ひゅ",
+      "romaji": "hyu",
+      "script": "hiragana",
+      "row": "hy",
+      "audio": "hiragana-hyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ひゅう",
+          "reading": "hyuu",
+          "meaning": "whoosh (sound)",
+          "dictionarySlug": "hyuu"
+        }
+      ]
+    },
+    {
+      "character": "ひょ",
+      "romaji": "hyo",
+      "script": "hiragana",
+      "row": "hy",
+      "audio": "hiragana-hyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ひょう",
+          "reading": "hyou",
+          "meaning": "table; label",
+          "dictionarySlug": "hyou"
+        },
+        {
+          "word": "ひょうたん",
+          "reading": "hyoutan",
+          "meaning": "gourd",
+          "dictionarySlug": "hyoutan"
+        }
+      ]
+    },
+    {
+      "character": "びゃ",
+      "romaji": "bya",
+      "script": "hiragana",
+      "row": "by",
+      "audio": "hiragana-bya.mp3",
+      "exampleWords": [
+        {
+          "word": "びゃく",
+          "reading": "byaku",
+          "meaning": "hundred (in compounds)",
+          "dictionarySlug": "byaku"
+        }
+      ]
+    },
+    {
+      "character": "びゅ",
+      "romaji": "byu",
+      "script": "hiragana",
+      "row": "by",
+      "audio": "hiragana-byu.mp3",
+      "exampleWords": [
+        {
+          "word": "びゅーりんぐ",
+          "reading": "byuuringu",
+          "meaning": "healing",
+          "dictionarySlug": "byuuringu"
+        }
+      ]
+    },
+    {
+      "character": "びょ",
+      "romaji": "byo",
+      "script": "hiragana",
+      "row": "by",
+      "audio": "hiragana-byo.mp3",
+      "exampleWords": [
+        {
+          "word": "びょうき",
+          "reading": "byouki",
+          "meaning": "illness",
+          "dictionarySlug": "byouki"
+        }
+      ]
+    },
+    {
+      "character": "ぴゃ",
+      "romaji": "pya",
+      "script": "hiragana",
+      "row": "py",
+      "audio": "hiragana-pya.mp3",
+      "exampleWords": [
+        {
+          "word": "ぴゃん",
+          "reading": "pyan",
+          "meaning": "bang (sound)",
+          "dictionarySlug": "pyan"
+        }
+      ]
+    },
+    {
+      "character": "ぴゅ",
+      "romaji": "pyu",
+      "script": "hiragana",
+      "row": "py",
+      "audio": "hiragana-pyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ぴゅう",
+          "reading": "pyuu",
+          "meaning": "squeak (sound)",
+          "dictionarySlug": "pyuu"
+        }
+      ]
+    },
+    {
+      "character": "ぴょ",
+      "romaji": "pyo",
+      "script": "hiragana",
+      "row": "py",
+      "audio": "hiragana-pyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ぴょん",
+          "reading": "pyon",
+          "meaning": "hop (sound)",
+          "dictionarySlug": "pyon"
+        }
+      ]
+    },
+    {
+      "character": "みゃ",
+      "romaji": "mya",
+      "script": "hiragana",
+      "row": "my",
+      "audio": "hiragana-mya.mp3",
+      "exampleWords": [
+        {
+          "word": "みゃく",
+          "reading": "myaku",
+          "meaning": "pulse",
+          "dictionarySlug": "myaku"
+        }
+      ]
+    },
+    {
+      "character": "みゅ",
+      "romaji": "myu",
+      "script": "hiragana",
+      "row": "my",
+      "audio": "hiragana-myu.mp3",
+      "exampleWords": [
+        {
+          "word": "みゅうじっく",
+          "reading": "myuujikku",
+          "meaning": "music",
+          "dictionarySlug": "myuujikku"
+        }
+      ]
+    },
+    {
+      "character": "みょ",
+      "romaji": "myo",
+      "script": "hiragana",
+      "row": "my",
+      "audio": "hiragana-myo.mp3",
+      "exampleWords": [
+        {
+          "word": "みょうじ",
+          "reading": "myouji",
+          "meaning": "family name",
+          "dictionarySlug": "myouji"
+        }
+      ]
+    },
+    {
+      "character": "りゃ",
+      "romaji": "rya",
+      "script": "hiragana",
+      "row": "ry",
+      "audio": "hiragana-rya.mp3",
+      "exampleWords": [
+        {
+          "word": "りゃく",
+          "reading": "ryaku",
+          "meaning": "abbreviation",
+          "dictionarySlug": "ryaku"
+        },
+        {
+          "word": "りゃん",
+          "reading": "ryan",
+          "meaning": "lion (loanword)",
+          "dictionarySlug": "ryan"
+        }
+      ]
+    },
+    {
+      "character": "りゅ",
+      "romaji": "ryu",
+      "script": "hiragana",
+      "row": "ry",
+      "audio": "hiragana-ryu.mp3",
+      "exampleWords": [
+        {
+          "word": "りゅう",
+          "reading": "ryuu",
+          "meaning": "dragon",
+          "dictionarySlug": "ryuu"
+        },
+        {
+          "word": "りゅうがく",
+          "reading": "ryuugaku",
+          "meaning": "study abroad",
+          "dictionarySlug": "ryuugaku"
+        }
+      ]
+    },
+    {
+      "character": "りょ",
+      "romaji": "ryo",
+      "script": "hiragana",
+      "row": "ry",
+      "audio": "hiragana-ryo.mp3",
+      "exampleWords": [
+        {
+          "word": "りょう",
+          "reading": "ryou",
+          "meaning": "dormitory; both",
+          "dictionarySlug": "ryou"
+        },
+        {
+          "word": "りょうり",
+          "reading": "ryouri",
+          "meaning": "cooking; cuisine",
+          "dictionarySlug": "ryouri"
+        }
+      ]
+    }
+  ],
+  "katakana": [
+    {
+      "character": "ア",
+      "romaji": "a",
+      "script": "katakana",
+      "row": "vowels",
+      "audio": "katakana-a.mp3",
+      "exampleWords": [
+        {
+          "word": "アニメ",
+          "reading": "anime",
+          "meaning": "animation",
+          "dictionarySlug": "anime"
+        },
+        {
+          "word": "アパート",
+          "reading": "apaato",
+          "meaning": "apartment",
+          "dictionarySlug": "apaato"
+        }
+      ]
+    },
+    {
+      "character": "イ",
+      "romaji": "i",
+      "script": "katakana",
+      "row": "vowels",
+      "audio": "katakana-i.mp3",
+      "exampleWords": [
+        {
+          "word": "イギリス",
+          "reading": "igirisu",
+          "meaning": "United Kingdom",
+          "dictionarySlug": "igirisu"
+        },
+        {
+          "word": "イベント",
+          "reading": "ibento",
+          "meaning": "event",
+          "dictionarySlug": "ibento"
+        }
+      ]
+    },
+    {
+      "character": "ウ",
+      "romaji": "u",
+      "script": "katakana",
+      "row": "vowels",
+      "audio": "katakana-u.mp3",
+      "exampleWords": [
+        {
+          "word": "ウイスキー",
+          "reading": "uisukii",
+          "meaning": "whisky",
+          "dictionarySlug": "uisukii"
+        },
+        {
+          "word": "ウール",
+          "reading": "uuru",
+          "meaning": "wool",
+          "dictionarySlug": "uuru"
+        }
+      ]
+    },
+    {
+      "character": "エ",
+      "romaji": "e",
+      "script": "katakana",
+      "row": "vowels",
+      "audio": "katakana-e.mp3",
+      "exampleWords": [
+        {
+          "word": "エレベーター",
+          "reading": "erebeetaa",
+          "meaning": "elevator",
+          "dictionarySlug": "erebeetaa"
+        },
+        {
+          "word": "エネルギー",
+          "reading": "enerugii",
+          "meaning": "energy",
+          "dictionarySlug": "enerugii"
+        }
+      ]
+    },
+    {
+      "character": "オ",
+      "romaji": "o",
+      "script": "katakana",
+      "row": "vowels",
+      "audio": "katakana-o.mp3",
+      "exampleWords": [
+        {
+          "word": "オレンジ",
+          "reading": "orenji",
+          "meaning": "orange",
+          "dictionarySlug": "orenji"
+        },
+        {
+          "word": "オフィス",
+          "reading": "ofisu",
+          "meaning": "office",
+          "dictionarySlug": "ofisu"
+        }
+      ]
+    },
+    {
+      "character": "カ",
+      "romaji": "ka",
+      "script": "katakana",
+      "row": "k",
+      "audio": "katakana-ka.mp3",
+      "exampleWords": [
+        {
+          "word": "カメラ",
+          "reading": "kamera",
+          "meaning": "camera",
+          "dictionarySlug": "kamera"
+        },
+        {
+          "word": "カード",
+          "reading": "kaado",
+          "meaning": "card",
+          "dictionarySlug": "kaado"
+        },
+        {
+          "word": "カフェ",
+          "reading": "kafe",
+          "meaning": "café",
+          "dictionarySlug": "kafe"
+        }
+      ]
+    },
+    {
+      "character": "キ",
+      "romaji": "ki",
+      "script": "katakana",
+      "row": "k",
+      "audio": "katakana-ki.mp3",
+      "exampleWords": [
+        {
+          "word": "キッチン",
+          "reading": "kicchin",
+          "meaning": "kitchen",
+          "dictionarySlug": "kicchin"
+        },
+        {
+          "word": "ギター",
+          "reading": "gitaa",
+          "meaning": "guitar",
+          "dictionarySlug": "gitaa"
+        }
+      ]
+    },
+    {
+      "character": "ク",
+      "romaji": "ku",
+      "script": "katakana",
+      "row": "k",
+      "audio": "katakana-ku.mp3",
+      "exampleWords": [
+        {
+          "word": "クラス",
+          "reading": "kurasu",
+          "meaning": "class",
+          "dictionarySlug": "kurasu"
+        },
+        {
+          "word": "クリーム",
+          "reading": "kuriimu",
+          "meaning": "cream",
+          "dictionarySlug": "kuriimu"
+        }
+      ]
+    },
+    {
+      "character": "ケ",
+      "romaji": "ke",
+      "script": "katakana",
+      "row": "k",
+      "audio": "katakana-ke.mp3",
+      "exampleWords": [
+        {
+          "word": "ケーキ",
+          "reading": "keeki",
+          "meaning": "cake",
+          "dictionarySlug": "keeki"
+        },
+        {
+          "word": "ケース",
+          "reading": "keesu",
+          "meaning": "case",
+          "dictionarySlug": "keesu"
+        }
+      ]
+    },
+    {
+      "character": "コ",
+      "romaji": "ko",
+      "script": "katakana",
+      "row": "k",
+      "audio": "katakana-ko.mp3",
+      "exampleWords": [
+        {
+          "word": "コーヒー",
+          "reading": "koohii",
+          "meaning": "coffee",
+          "dictionarySlug": "koohii"
+        },
+        {
+          "word": "コピー",
+          "reading": "kopii",
+          "meaning": "copy",
+          "dictionarySlug": "kopii"
+        }
+      ]
+    },
+    {
+      "character": "サ",
+      "romaji": "sa",
+      "script": "katakana",
+      "row": "s",
+      "audio": "katakana-sa.mp3",
+      "exampleWords": [
+        {
+          "word": "サラダ",
+          "reading": "sarada",
+          "meaning": "salad",
+          "dictionarySlug": "sarada"
+        },
+        {
+          "word": "サッカー",
+          "reading": "sakkaa",
+          "meaning": "soccer",
+          "dictionarySlug": "sakkaa"
+        }
+      ]
+    },
+    {
+      "character": "シ",
+      "romaji": "shi",
+      "script": "katakana",
+      "row": "s",
+      "audio": "katakana-shi.mp3",
+      "exampleWords": [
+        {
+          "word": "シャツ",
+          "reading": "shatsu",
+          "meaning": "shirt",
+          "dictionarySlug": "shatsu"
+        },
+        {
+          "word": "シート",
+          "reading": "shiito",
+          "meaning": "sheet; seat",
+          "dictionarySlug": "shiito"
+        }
+      ]
+    },
+    {
+      "character": "ス",
+      "romaji": "su",
+      "script": "katakana",
+      "row": "s",
+      "audio": "katakana-su.mp3",
+      "exampleWords": [
+        {
+          "word": "スープ",
+          "reading": "suupu",
+          "meaning": "soup",
+          "dictionarySlug": "suupu"
+        },
+        {
+          "word": "スカート",
+          "reading": "sukaato",
+          "meaning": "skirt",
+          "dictionarySlug": "sukaato"
+        }
+      ]
+    },
+    {
+      "character": "セ",
+      "romaji": "se",
+      "script": "katakana",
+      "row": "s",
+      "audio": "katakana-se.mp3",
+      "exampleWords": [
+        {
+          "word": "セーター",
+          "reading": "seetaa",
+          "meaning": "sweater",
+          "dictionarySlug": "seetaa"
+        },
+        {
+          "word": "セット",
+          "reading": "setto",
+          "meaning": "set",
+          "dictionarySlug": "setto"
+        }
+      ]
+    },
+    {
+      "character": "ソ",
+      "romaji": "so",
+      "script": "katakana",
+      "row": "s",
+      "audio": "katakana-so.mp3",
+      "exampleWords": [
+        {
+          "word": "ソファ",
+          "reading": "sofa",
+          "meaning": "sofa",
+          "dictionarySlug": "sofa"
+        },
+        {
+          "word": "ソース",
+          "reading": "soosu",
+          "meaning": "sauce",
+          "dictionarySlug": "soosu"
+        }
+      ]
+    },
+    {
+      "character": "タ",
+      "romaji": "ta",
+      "script": "katakana",
+      "row": "t",
+      "audio": "katakana-ta.mp3",
+      "exampleWords": [
+        {
+          "word": "タクシー",
+          "reading": "takushii",
+          "meaning": "taxi",
+          "dictionarySlug": "takushii"
+        },
+        {
+          "word": "タオル",
+          "reading": "taoru",
+          "meaning": "towel",
+          "dictionarySlug": "taoru"
+        }
+      ]
+    },
+    {
+      "character": "チ",
+      "romaji": "chi",
+      "script": "katakana",
+      "row": "t",
+      "audio": "katakana-chi.mp3",
+      "exampleWords": [
+        {
+          "word": "チーズ",
+          "reading": "chiizu",
+          "meaning": "cheese",
+          "dictionarySlug": "chiizu"
+        },
+        {
+          "word": "チケット",
+          "reading": "chiketto",
+          "meaning": "ticket",
+          "dictionarySlug": "chiketto"
+        }
+      ]
+    },
+    {
+      "character": "ツ",
+      "romaji": "tsu",
+      "script": "katakana",
+      "row": "t",
+      "audio": "katakana-tsu.mp3",
+      "exampleWords": [
+        {
+          "word": "ツアー",
+          "reading": "tsuaa",
+          "meaning": "tour",
+          "dictionarySlug": "tsuaa"
+        },
+        {
+          "word": "ツール",
+          "reading": "tsuuru",
+          "meaning": "tool",
+          "dictionarySlug": "tsuuru"
+        }
+      ]
+    },
+    {
+      "character": "テ",
+      "romaji": "te",
+      "script": "katakana",
+      "row": "t",
+      "audio": "katakana-te.mp3",
+      "exampleWords": [
+        {
+          "word": "テレビ",
+          "reading": "terebi",
+          "meaning": "television",
+          "dictionarySlug": "terebi"
+        },
+        {
+          "word": "テーブル",
+          "reading": "teeburu",
+          "meaning": "table",
+          "dictionarySlug": "teeburu"
+        }
+      ]
+    },
+    {
+      "character": "ト",
+      "romaji": "to",
+      "script": "katakana",
+      "row": "t",
+      "audio": "katakana-to.mp3",
+      "exampleWords": [
+        {
+          "word": "トイレ",
+          "reading": "toire",
+          "meaning": "toilet",
+          "dictionarySlug": "toire"
+        },
+        {
+          "word": "トマト",
+          "reading": "tomato",
+          "meaning": "tomato",
+          "dictionarySlug": "tomato"
+        }
+      ]
+    },
+    {
+      "character": "ナ",
+      "romaji": "na",
+      "script": "katakana",
+      "row": "n",
+      "audio": "katakana-na.mp3",
+      "exampleWords": [
+        {
+          "word": "ナイフ",
+          "reading": "naifu",
+          "meaning": "knife",
+          "dictionarySlug": "naifu"
+        },
+        {
+          "word": "ナンバー",
+          "reading": "nanbaa",
+          "meaning": "number",
+          "dictionarySlug": "nanbaa"
+        }
+      ]
+    },
+    {
+      "character": "ニ",
+      "romaji": "ni",
+      "script": "katakana",
+      "row": "n",
+      "audio": "katakana-ni.mp3",
+      "exampleWords": [
+        {
+          "word": "ニュース",
+          "reading": "nyuusu",
+          "meaning": "news",
+          "dictionarySlug": "nyuusu"
+        },
+        {
+          "word": "ニット",
+          "reading": "nitto",
+          "meaning": "knit",
+          "dictionarySlug": "nitto"
+        }
+      ]
+    },
+    {
+      "character": "ヌ",
+      "romaji": "nu",
+      "script": "katakana",
+      "row": "n",
+      "audio": "katakana-nu.mp3",
+      "exampleWords": [
+        {
+          "word": "ヌードル",
+          "reading": "nuudoru",
+          "meaning": "noodles",
+          "dictionarySlug": "nuudoru"
+        }
+      ]
+    },
+    {
+      "character": "ネ",
+      "romaji": "ne",
+      "script": "katakana",
+      "row": "n",
+      "audio": "katakana-ne.mp3",
+      "exampleWords": [
+        {
+          "word": "ネクタイ",
+          "reading": "nekutai",
+          "meaning": "necktie",
+          "dictionarySlug": "nekutai"
+        },
+        {
+          "word": "ネット",
+          "reading": "netto",
+          "meaning": "net; internet",
+          "dictionarySlug": "netto"
+        }
+      ]
+    },
+    {
+      "character": "ノ",
+      "romaji": "no",
+      "script": "katakana",
+      "row": "n",
+      "audio": "katakana-no.mp3",
+      "exampleWords": [
+        {
+          "word": "ノート",
+          "reading": "nooto",
+          "meaning": "notebook",
+          "dictionarySlug": "nooto"
+        }
+      ]
+    },
+    {
+      "character": "ハ",
+      "romaji": "ha",
+      "script": "katakana",
+      "row": "h",
+      "audio": "katakana-ha.mp3",
+      "exampleWords": [
+        {
+          "word": "ハンバーガー",
+          "reading": "hanbaagaa",
+          "meaning": "hamburger",
+          "dictionarySlug": "hanbaagaa"
+        },
+        {
+          "word": "バス",
+          "reading": "basu",
+          "meaning": "bus",
+          "dictionarySlug": "basu"
+        }
+      ]
+    },
+    {
+      "character": "ヒ",
+      "romaji": "hi",
+      "script": "katakana",
+      "row": "h",
+      "audio": "katakana-hi.mp3",
+      "exampleWords": [
+        {
+          "word": "ヒーター",
+          "reading": "hiitaa",
+          "meaning": "heater",
+          "dictionarySlug": "hiitaa"
+        },
+        {
+          "word": "ビール",
+          "reading": "biiru",
+          "meaning": "beer",
+          "dictionarySlug": "biiru"
+        }
+      ]
+    },
+    {
+      "character": "フ",
+      "romaji": "fu",
+      "script": "katakana",
+      "row": "h",
+      "audio": "katakana-fu.mp3",
+      "exampleWords": [
+        {
+          "word": "フィルム",
+          "reading": "firumu",
+          "meaning": "film",
+          "dictionarySlug": "firumu"
+        },
+        {
+          "word": "フルーツ",
+          "reading": "furuutsu",
+          "meaning": "fruit",
+          "dictionarySlug": "furuutsu"
+        }
+      ]
+    },
+    {
+      "character": "ヘ",
+      "romaji": "he",
+      "script": "katakana",
+      "row": "h",
+      "audio": "katakana-he.mp3",
+      "exampleWords": [
+        {
+          "word": "ヘリコプター",
+          "reading": "herikoputaa",
+          "meaning": "helicopter",
+          "dictionarySlug": "herikoputaa"
+        }
+      ]
+    },
+    {
+      "character": "ホ",
+      "romaji": "ho",
+      "script": "katakana",
+      "row": "h",
+      "audio": "katakana-ho.mp3",
+      "exampleWords": [
+        {
+          "word": "ホテル",
+          "reading": "hoteru",
+          "meaning": "hotel",
+          "dictionarySlug": "hoteru"
+        },
+        {
+          "word": "ボタン",
+          "reading": "botan",
+          "meaning": "button",
+          "dictionarySlug": "botan"
+        }
+      ]
+    },
+    {
+      "character": "マ",
+      "romaji": "ma",
+      "script": "katakana",
+      "row": "m",
+      "audio": "katakana-ma.mp3",
+      "exampleWords": [
+        {
+          "word": "マンガ",
+          "reading": "manga",
+          "meaning": "manga",
+          "dictionarySlug": "manga"
+        },
+        {
+          "word": "マスク",
+          "reading": "masuku",
+          "meaning": "mask",
+          "dictionarySlug": "masuku"
+        }
+      ]
+    },
+    {
+      "character": "ミ",
+      "romaji": "mi",
+      "script": "katakana",
+      "row": "m",
+      "audio": "katakana-mi.mp3",
+      "exampleWords": [
+        {
+          "word": "ミルク",
+          "reading": "miruku",
+          "meaning": "milk",
+          "dictionarySlug": "miruku"
+        },
+        {
+          "word": "ミュージック",
+          "reading": "myuujikku",
+          "meaning": "music",
+          "dictionarySlug": "myuujikku"
+        }
+      ]
+    },
+    {
+      "character": "ム",
+      "romaji": "mu",
+      "script": "katakana",
+      "row": "m",
+      "audio": "katakana-mu.mp3",
+      "exampleWords": [
+        {
+          "word": "ムード",
+          "reading": "muudo",
+          "meaning": "mood",
+          "dictionarySlug": "muudo"
+        }
+      ]
+    },
+    {
+      "character": "メ",
+      "romaji": "me",
+      "script": "katakana",
+      "row": "m",
+      "audio": "katakana-me.mp3",
+      "exampleWords": [
+        {
+          "word": "メニュー",
+          "reading": "menyuu",
+          "meaning": "menu",
+          "dictionarySlug": "menyuu"
+        },
+        {
+          "word": "メール",
+          "reading": "meeru",
+          "meaning": "email",
+          "dictionarySlug": "meeru"
+        }
+      ]
+    },
+    {
+      "character": "モ",
+      "romaji": "mo",
+      "script": "katakana",
+      "row": "m",
+      "audio": "katakana-mo.mp3",
+      "exampleWords": [
+        {
+          "word": "モデル",
+          "reading": "moderu",
+          "meaning": "model",
+          "dictionarySlug": "moderu"
+        }
+      ]
+    },
+    {
+      "character": "ヤ",
+      "romaji": "ya",
+      "script": "katakana",
+      "row": "y",
+      "audio": "katakana-ya.mp3",
+      "exampleWords": [
+        {
+          "word": "ヤクルト",
+          "reading": "yakuruto",
+          "meaning": "Yakult",
+          "dictionarySlug": "yakuruto"
+        }
+      ]
+    },
+    {
+      "character": "ユ",
+      "romaji": "yu",
+      "script": "katakana",
+      "row": "y",
+      "audio": "katakana-yu.mp3",
+      "exampleWords": [
+        {
+          "word": "ユニフォーム",
+          "reading": "yunifoomu",
+          "meaning": "uniform",
+          "dictionarySlug": "yunifoomu"
+        }
+      ]
+    },
+    {
+      "character": "ヨ",
+      "romaji": "yo",
+      "script": "katakana",
+      "row": "y",
+      "audio": "katakana-yo.mp3",
+      "exampleWords": [
+        {
+          "word": "ヨーグルト",
+          "reading": "yooguruto",
+          "meaning": "yogurt",
+          "dictionarySlug": "yooguruto"
+        }
+      ]
+    },
+    {
+      "character": "ラ",
+      "romaji": "ra",
+      "script": "katakana",
+      "row": "r",
+      "audio": "katakana-ra.mp3",
+      "exampleWords": [
+        {
+          "word": "ラーメン",
+          "reading": "raamen",
+          "meaning": "ramen",
+          "dictionarySlug": "raamen"
+        },
+        {
+          "word": "ラジオ",
+          "reading": "rajio",
+          "meaning": "radio",
+          "dictionarySlug": "rajio"
+        }
+      ]
+    },
+    {
+      "character": "リ",
+      "romaji": "ri",
+      "script": "katakana",
+      "row": "r",
+      "audio": "katakana-ri.mp3",
+      "exampleWords": [
+        {
+          "word": "リモコン",
+          "reading": "rimokon",
+          "meaning": "remote control",
+          "dictionarySlug": "rimokon"
+        },
+        {
+          "word": "リズム",
+          "reading": "rizumu",
+          "meaning": "rhythm",
+          "dictionarySlug": "rizumu"
+        }
+      ]
+    },
+    {
+      "character": "ル",
+      "romaji": "ru",
+      "script": "katakana",
+      "row": "r",
+      "audio": "katakana-ru.mp3",
+      "exampleWords": [
+        {
+          "word": "ルール",
+          "reading": "ruuru",
+          "meaning": "rule",
+          "dictionarySlug": "ruuru"
+        }
+      ]
+    },
+    {
+      "character": "レ",
+      "romaji": "re",
+      "script": "katakana",
+      "row": "r",
+      "audio": "katakana-re.mp3",
+      "exampleWords": [
+        {
+          "word": "レストラン",
+          "reading": "resutoran",
+          "meaning": "restaurant",
+          "dictionarySlug": "resutoran"
+        },
+        {
+          "word": "レコード",
+          "reading": "rekoodo",
+          "meaning": "record",
+          "dictionarySlug": "rekoodo"
+        }
+      ]
+    },
+    {
+      "character": "ロ",
+      "romaji": "ro",
+      "script": "katakana",
+      "row": "r",
+      "audio": "katakana-ro.mp3",
+      "exampleWords": [
+        {
+          "word": "ロボット",
+          "reading": "robotto",
+          "meaning": "robot",
+          "dictionarySlug": "robotto"
+        }
+      ]
+    },
+    {
+      "character": "ワ",
+      "romaji": "wa",
+      "script": "katakana",
+      "row": "w",
+      "audio": "katakana-wa.mp3",
+      "exampleWords": [
+        {
+          "word": "ワイン",
+          "reading": "wain",
+          "meaning": "wine",
+          "dictionarySlug": "wain"
+        }
+      ]
+    },
+    {
+      "character": "ヲ",
+      "romaji": "wo",
+      "script": "katakana",
+      "row": "w",
+      "audio": "katakana-wo.mp3",
+      "exampleWords": [
+        {
+          "word": "ヲタク",
+          "reading": "otaku",
+          "meaning": "otaku",
+          "dictionarySlug": "otaku"
+        }
+      ]
+    },
+    {
+      "character": "ン",
+      "romaji": "n",
+      "script": "katakana",
+      "row": "special",
+      "audio": "katakana-n.mp3",
+      "exampleWords": [
+        {
+          "word": "パン",
+          "reading": "pan",
+          "meaning": "bread",
+          "dictionarySlug": "pan"
+        },
+        {
+          "word": "コンピューター",
+          "reading": "konpyuutaa",
+          "meaning": "computer",
+          "dictionarySlug": "konpyuutaa"
+        }
+      ]
+    },
+    {
+      "character": "ガ",
+      "romaji": "ga",
+      "script": "katakana",
+      "row": "g",
+      "audio": "katakana-ga.mp3",
+      "exampleWords": [
+        {
+          "word": "ガソリン",
+          "reading": "gasorin",
+          "meaning": "gasoline",
+          "dictionarySlug": "gasorin"
+        }
+      ]
+    },
+    {
+      "character": "ギ",
+      "romaji": "gi",
+      "script": "katakana",
+      "row": "g",
+      "audio": "katakana-gi.mp3",
+      "exampleWords": [
+        {
+          "word": "ギャル",
+          "reading": "gyaru",
+          "meaning": "gal (young woman)",
+          "dictionarySlug": "gyaru"
+        }
+      ]
+    },
+    {
+      "character": "グ",
+      "romaji": "gu",
+      "script": "katakana",
+      "row": "g",
+      "audio": "katakana-gu.mp3",
+      "exampleWords": [
+        {
+          "word": "グミ",
+          "reading": "gumi",
+          "meaning": "gummy candy",
+          "dictionarySlug": "gumi"
+        }
+      ]
+    },
+    {
+      "character": "ゲ",
+      "romaji": "ge",
+      "script": "katakana",
+      "row": "g",
+      "audio": "katakana-ge.mp3",
+      "exampleWords": [
+        {
+          "word": "ゲーム",
+          "reading": "geemu",
+          "meaning": "game",
+          "dictionarySlug": "geemu"
+        }
+      ]
+    },
+    {
+      "character": "ゴ",
+      "romaji": "go",
+      "script": "katakana",
+      "row": "g",
+      "audio": "katakana-go.mp3",
+      "exampleWords": [
+        {
+          "word": "ゴルフ",
+          "reading": "gorufu",
+          "meaning": "golf",
+          "dictionarySlug": "gorufu"
+        }
+      ]
+    },
+    {
+      "character": "ザ",
+      "romaji": "za",
+      "script": "katakana",
+      "row": "z",
+      "audio": "katakana-za.mp3",
+      "exampleWords": [
+        {
+          "word": "ザル",
+          "reading": "zaru",
+          "meaning": "strainer",
+          "dictionarySlug": "zaru"
+        }
+      ]
+    },
+    {
+      "character": "ジ",
+      "romaji": "ji",
+      "script": "katakana",
+      "row": "z",
+      "audio": "katakana-ji.mp3",
+      "exampleWords": [
+        {
+          "word": "ジャズ",
+          "reading": "jazu",
+          "meaning": "jazz",
+          "dictionarySlug": "jazu"
+        },
+        {
+          "word": "ジーンズ",
+          "reading": "jiinzu",
+          "meaning": "jeans",
+          "dictionarySlug": "jiinzu"
+        }
+      ]
+    },
+    {
+      "character": "ズ",
+      "romaji": "zu",
+      "script": "katakana",
+      "row": "z",
+      "audio": "katakana-zu.mp3",
+      "exampleWords": [
+        {
+          "word": "ズボン",
+          "reading": "zubon",
+          "meaning": "trousers",
+          "dictionarySlug": "zubon"
+        }
+      ]
+    },
+    {
+      "character": "ゼ",
+      "romaji": "ze",
+      "script": "katakana",
+      "row": "z",
+      "audio": "katakana-ze.mp3",
+      "exampleWords": [
+        {
+          "word": "ゼロ",
+          "reading": "zero",
+          "meaning": "zero",
+          "dictionarySlug": "zero"
+        }
+      ]
+    },
+    {
+      "character": "ゾ",
+      "romaji": "zo",
+      "script": "katakana",
+      "row": "z",
+      "audio": "katakana-zo.mp3",
+      "exampleWords": [
+        {
+          "word": "ゾウ",
+          "reading": "zou",
+          "meaning": "elephant",
+          "dictionarySlug": "zou"
+        }
+      ]
+    },
+    {
+      "character": "ダ",
+      "romaji": "da",
+      "script": "katakana",
+      "row": "d",
+      "audio": "katakana-da.mp3",
+      "exampleWords": [
+        {
+          "word": "ダンス",
+          "reading": "dansu",
+          "meaning": "dance",
+          "dictionarySlug": "dansu"
+        }
+      ]
+    },
+    {
+      "character": "ヂ",
+      "romaji": "di",
+      "script": "katakana",
+      "row": "d",
+      "audio": "katakana-di.mp3",
+      "exampleWords": [
+        {
+          "word": "ヂーゼル",
+          "reading": "diizeru",
+          "meaning": "diesel",
+          "dictionarySlug": "diizeru"
+        }
+      ]
+    },
+    {
+      "character": "ヅ",
+      "romaji": "du",
+      "script": "katakana",
+      "row": "d",
+      "audio": "katakana-du.mp3",
+      "exampleWords": [
+        {
+          "word": "ヅル",
+          "reading": "zuru",
+          "meaning": "to slack off (slang)",
+          "dictionarySlug": "zuru"
+        }
+      ]
+    },
+    {
+      "character": "デ",
+      "romaji": "de",
+      "script": "katakana",
+      "row": "d",
+      "audio": "katakana-de.mp3",
+      "exampleWords": [
+        {
+          "word": "デザイン",
+          "reading": "dezain",
+          "meaning": "design",
+          "dictionarySlug": "dezain"
+        }
+      ]
+    },
+    {
+      "character": "ド",
+      "romaji": "do",
+      "script": "katakana",
+      "row": "d",
+      "audio": "katakana-do.mp3",
+      "exampleWords": [
+        {
+          "word": "ドア",
+          "reading": "doa",
+          "meaning": "door",
+          "dictionarySlug": "doa"
+        },
+        {
+          "word": "ドライブ",
+          "reading": "doraibu",
+          "meaning": "drive",
+          "dictionarySlug": "doraibu"
+        }
+      ]
+    },
+    {
+      "character": "バ",
+      "romaji": "ba",
+      "script": "katakana",
+      "row": "b",
+      "audio": "katakana-ba.mp3",
+      "exampleWords": [
+        {
+          "word": "バター",
+          "reading": "bataa",
+          "meaning": "butter",
+          "dictionarySlug": "bataa"
+        }
+      ]
+    },
+    {
+      "character": "ビ",
+      "romaji": "bi",
+      "script": "katakana",
+      "row": "b",
+      "audio": "katakana-bi.mp3",
+      "exampleWords": [
+        {
+          "word": "ビデオ",
+          "reading": "bideo",
+          "meaning": "video",
+          "dictionarySlug": "bideo"
+        }
+      ]
+    },
+    {
+      "character": "ブ",
+      "romaji": "bu",
+      "script": "katakana",
+      "row": "b",
+      "audio": "katakana-bu.mp3",
+      "exampleWords": [
+        {
+          "word": "ブログ",
+          "reading": "burogu",
+          "meaning": "blog",
+          "dictionarySlug": "burogu"
+        }
+      ]
+    },
+    {
+      "character": "ベ",
+      "romaji": "be",
+      "script": "katakana",
+      "row": "b",
+      "audio": "katakana-be.mp3",
+      "exampleWords": [
+        {
+          "word": "ベッド",
+          "reading": "beddo",
+          "meaning": "bed",
+          "dictionarySlug": "beddo"
+        }
+      ]
+    },
+    {
+      "character": "ボ",
+      "romaji": "bo",
+      "script": "katakana",
+      "row": "b",
+      "audio": "katakana-bo.mp3",
+      "exampleWords": [
+        {
+          "word": "ボール",
+          "reading": "booru",
+          "meaning": "ball",
+          "dictionarySlug": "booru"
+        }
+      ]
+    },
+    {
+      "character": "パ",
+      "romaji": "pa",
+      "script": "katakana",
+      "row": "p",
+      "audio": "katakana-pa.mp3",
+      "exampleWords": [
+        {
+          "word": "パン",
+          "reading": "pan",
+          "meaning": "bread",
+          "dictionarySlug": "pan"
+        },
+        {
+          "word": "パーティー",
+          "reading": "paatii",
+          "meaning": "party",
+          "dictionarySlug": "paatii"
+        }
+      ]
+    },
+    {
+      "character": "ピ",
+      "romaji": "pi",
+      "script": "katakana",
+      "row": "p",
+      "audio": "katakana-pi.mp3",
+      "exampleWords": [
+        {
+          "word": "ピアノ",
+          "reading": "piano",
+          "meaning": "piano",
+          "dictionarySlug": "piano"
+        }
+      ]
+    },
+    {
+      "character": "プ",
+      "romaji": "pu",
+      "script": "katakana",
+      "row": "p",
+      "audio": "katakana-pu.mp3",
+      "exampleWords": [
+        {
+          "word": "プール",
+          "reading": "puuru",
+          "meaning": "pool",
+          "dictionarySlug": "puuru"
+        }
+      ]
+    },
+    {
+      "character": "ペ",
+      "romaji": "pe",
+      "script": "katakana",
+      "row": "p",
+      "audio": "katakana-pe.mp3",
+      "exampleWords": [
+        {
+          "word": "ペン",
+          "reading": "pen",
+          "meaning": "pen",
+          "dictionarySlug": "pen"
+        }
+      ]
+    },
+    {
+      "character": "ポ",
+      "romaji": "po",
+      "script": "katakana",
+      "row": "p",
+      "audio": "katakana-po.mp3",
+      "exampleWords": [
+        {
+          "word": "ポスト",
+          "reading": "posuto",
+          "meaning": "post",
+          "dictionarySlug": "posuto"
+        }
+      ]
+    },
+    {
+      "character": "キャ",
+      "romaji": "kya",
+      "script": "katakana",
+      "row": "ky",
+      "audio": "katakana-kya.mp3",
+      "exampleWords": [
+        {
+          "word": "キャンプ",
+          "reading": "kyanpu",
+          "meaning": "camp",
+          "dictionarySlug": "kyanpu"
+        }
+      ]
+    },
+    {
+      "character": "キュ",
+      "romaji": "kyu",
+      "script": "katakana",
+      "row": "ky",
+      "audio": "katakana-kyu.mp3",
+      "exampleWords": [
+        {
+          "word": "キュウリ",
+          "reading": "kyuuri",
+          "meaning": "cucumber",
+          "dictionarySlug": "kyuuri"
+        }
+      ]
+    },
+    {
+      "character": "キョ",
+      "romaji": "kyo",
+      "script": "katakana",
+      "row": "ky",
+      "audio": "katakana-kyo.mp3",
+      "exampleWords": [
+        {
+          "word": "キョウ",
+          "reading": "kyou",
+          "meaning": "today (colloquial)",
+          "dictionarySlug": "kyou"
+        }
+      ]
+    },
+    {
+      "character": "ギャ",
+      "romaji": "gya",
+      "script": "katakana",
+      "row": "gy",
+      "audio": "katakana-gya.mp3",
+      "exampleWords": [
+        {
+          "word": "ギャグ",
+          "reading": "gyagu",
+          "meaning": "gag; joke",
+          "dictionarySlug": "gyagu"
+        }
+      ]
+    },
+    {
+      "character": "ギュ",
+      "romaji": "gyu",
+      "script": "katakana",
+      "row": "gy",
+      "audio": "katakana-gyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ギュウニク",
+          "reading": "gyuuniku",
+          "meaning": "beef",
+          "dictionarySlug": "gyuuniku"
+        }
+      ]
+    },
+    {
+      "character": "ギョ",
+      "romaji": "gyo",
+      "script": "katakana",
+      "row": "gy",
+      "audio": "katakana-gyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ギョーザ",
+          "reading": "gyouza",
+          "meaning": "dumpling",
+          "dictionarySlug": "gyouza"
+        }
+      ]
+    },
+    {
+      "character": "シャ",
+      "romaji": "sha",
+      "script": "katakana",
+      "row": "sh",
+      "audio": "katakana-sha.mp3",
+      "exampleWords": [
+        {
+          "word": "シャワー",
+          "reading": "shawaa",
+          "meaning": "shower",
+          "dictionarySlug": "shawaa"
+        }
+      ]
+    },
+    {
+      "character": "シュ",
+      "romaji": "shu",
+      "script": "katakana",
+      "row": "sh",
+      "audio": "katakana-shu.mp3",
+      "exampleWords": [
+        {
+          "word": "シューズ",
+          "reading": "shuuzu",
+          "meaning": "shoes",
+          "dictionarySlug": "shuuzu"
+        }
+      ]
+    },
+    {
+      "character": "ショ",
+      "romaji": "sho",
+      "script": "katakana",
+      "row": "sh",
+      "audio": "katakana-sho.mp3",
+      "exampleWords": [
+        {
+          "word": "ショック",
+          "reading": "shokku",
+          "meaning": "shock",
+          "dictionarySlug": "shokku"
+        }
+      ]
+    },
+    {
+      "character": "ジャ",
+      "romaji": "ja",
+      "script": "katakana",
+      "row": "j",
+      "audio": "katakana-ja.mp3",
+      "exampleWords": [
+        {
+          "word": "ジャム",
+          "reading": "jamu",
+          "meaning": "jam",
+          "dictionarySlug": "jamu"
+        }
+      ]
+    },
+    {
+      "character": "ジュ",
+      "romaji": "ju",
+      "script": "katakana",
+      "row": "j",
+      "audio": "katakana-ju.mp3",
+      "exampleWords": [
+        {
+          "word": "ジュース",
+          "reading": "juusu",
+          "meaning": "juice",
+          "dictionarySlug": "juusu"
+        }
+      ]
+    },
+    {
+      "character": "ジョ",
+      "romaji": "jo",
+      "script": "katakana",
+      "row": "j",
+      "audio": "katakana-jo.mp3",
+      "exampleWords": [
+        {
+          "word": "ジョーク",
+          "reading": "jooku",
+          "meaning": "joke",
+          "dictionarySlug": "jooku"
+        }
+      ]
+    },
+    {
+      "character": "チャ",
+      "romaji": "cha",
+      "script": "katakana",
+      "row": "ch",
+      "audio": "katakana-cha.mp3",
+      "exampleWords": [
+        {
+          "word": "チャンス",
+          "reading": "chansu",
+          "meaning": "chance",
+          "dictionarySlug": "chansu"
+        }
+      ]
+    },
+    {
+      "character": "チュ",
+      "romaji": "chu",
+      "script": "katakana",
+      "row": "ch",
+      "audio": "katakana-chu.mp3",
+      "exampleWords": [
+        {
+          "word": "チューブ",
+          "reading": "chuubu",
+          "meaning": "tube",
+          "dictionarySlug": "chuubu"
+        }
+      ]
+    },
+    {
+      "character": "チョ",
+      "romaji": "cho",
+      "script": "katakana",
+      "row": "ch",
+      "audio": "katakana-cho.mp3",
+      "exampleWords": [
+        {
+          "word": "チョコ",
+          "reading": "choko",
+          "meaning": "chocolate",
+          "dictionarySlug": "choko"
+        }
+      ]
+    },
+    {
+      "character": "ニャ",
+      "romaji": "nya",
+      "script": "katakana",
+      "row": "ny",
+      "audio": "katakana-nya.mp3",
+      "exampleWords": [
+        {
+          "word": "ニャン",
+          "reading": "nyan",
+          "meaning": "meow",
+          "dictionarySlug": "nyan"
+        }
+      ]
+    },
+    {
+      "character": "ニュ",
+      "romaji": "nyu",
+      "script": "katakana",
+      "row": "ny",
+      "audio": "katakana-nyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ニュー",
+          "reading": "nyuu",
+          "meaning": "new (prefix)",
+          "dictionarySlug": "nyuu"
+        }
+      ]
+    },
+    {
+      "character": "ニョ",
+      "romaji": "nyo",
+      "script": "katakana",
+      "row": "ny",
+      "audio": "katakana-nyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ニョロニョロ",
+          "reading": "nyoronyoro",
+          "meaning": "wiggling",
+          "dictionarySlug": "nyoronyoro"
+        }
+      ]
+    },
+    {
+      "character": "ヒャ",
+      "romaji": "hya",
+      "script": "katakana",
+      "row": "hy",
+      "audio": "katakana-hya.mp3",
+      "exampleWords": [
+        {
+          "word": "ヒャッハー",
+          "reading": "hyahhaa",
+          "meaning": "exclamation of effort",
+          "dictionarySlug": "hyahhaa"
+        }
+      ]
+    },
+    {
+      "character": "ヒュ",
+      "romaji": "hyu",
+      "script": "katakana",
+      "row": "hy",
+      "audio": "katakana-hyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ヒューマン",
+          "reading": "hyuuman",
+          "meaning": "human",
+          "dictionarySlug": "hyuuman"
+        }
+      ]
+    },
+    {
+      "character": "ヒョ",
+      "romaji": "hyo",
+      "script": "katakana",
+      "row": "hy",
+      "audio": "katakana-hyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ヒョウ",
+          "reading": "hyou",
+          "meaning": "leopard; gauge",
+          "dictionarySlug": "hyou"
+        }
+      ]
+    },
+    {
+      "character": "ビャ",
+      "romaji": "bya",
+      "script": "katakana",
+      "row": "by",
+      "audio": "katakana-bya.mp3",
+      "exampleWords": [
+        {
+          "word": "ビャンビャン",
+          "reading": "byanbyan",
+          "meaning": "noodle dish",
+          "dictionarySlug": "byanbyan"
+        }
+      ]
+    },
+    {
+      "character": "ビュ",
+      "romaji": "byu",
+      "script": "katakana",
+      "row": "by",
+      "audio": "katakana-byu.mp3",
+      "exampleWords": [
+        {
+          "word": "ビュッフェ",
+          "reading": "byuffe",
+          "meaning": "buffet",
+          "dictionarySlug": "byuffe"
+        }
+      ]
+    },
+    {
+      "character": "ビョ",
+      "romaji": "byo",
+      "script": "katakana",
+      "row": "by",
+      "audio": "katakana-byo.mp3",
+      "exampleWords": [
+        {
+          "word": "ビョウ",
+          "reading": "byou",
+          "meaning": "second (time unit)",
+          "dictionarySlug": "byou"
+        }
+      ]
+    },
+    {
+      "character": "ピャ",
+      "romaji": "pya",
+      "script": "katakana",
+      "row": "py",
+      "audio": "katakana-pya.mp3",
+      "exampleWords": [
+        {
+          "word": "ピャン",
+          "reading": "pyan",
+          "meaning": "bang (sound)",
+          "dictionarySlug": "pyan"
+        }
+      ]
+    },
+    {
+      "character": "ピュ",
+      "romaji": "pyu",
+      "script": "katakana",
+      "row": "py",
+      "audio": "katakana-pyu.mp3",
+      "exampleWords": [
+        {
+          "word": "ピュア",
+          "reading": "pyua",
+          "meaning": "pure",
+          "dictionarySlug": "pyua"
+        }
+      ]
+    },
+    {
+      "character": "ピョ",
+      "romaji": "pyo",
+      "script": "katakana",
+      "row": "py",
+      "audio": "katakana-pyo.mp3",
+      "exampleWords": [
+        {
+          "word": "ピョン",
+          "reading": "pyon",
+          "meaning": "hop (sound)",
+          "dictionarySlug": "pyon"
+        }
+      ]
+    },
+    {
+      "character": "ミャ",
+      "romaji": "mya",
+      "script": "katakana",
+      "row": "my",
+      "audio": "katakana-mya.mp3",
+      "exampleWords": [
+        {
+          "word": "ミャオ",
+          "reading": "myao",
+          "meaning": "meow (variant)",
+          "dictionarySlug": "myao"
+        }
+      ]
+    },
+    {
+      "character": "ミュ",
+      "romaji": "myu",
+      "script": "katakana",
+      "row": "my",
+      "audio": "katakana-myu.mp3",
+      "exampleWords": [
+        {
+          "word": "ミュージック",
+          "reading": "myuujikku",
+          "meaning": "music",
+          "dictionarySlug": "myuujikku"
+        }
+      ]
+    },
+    {
+      "character": "ミョ",
+      "romaji": "myo",
+      "script": "katakana",
+      "row": "my",
+      "audio": "katakana-myo.mp3",
+      "exampleWords": [
+        {
+          "word": "ミョウ",
+          "reading": "myou",
+          "meaning": "name; life",
+          "dictionarySlug": "myou"
+        }
+      ]
+    },
+    {
+      "character": "リャ",
+      "romaji": "rya",
+      "script": "katakana",
+      "row": "ry",
+      "audio": "katakana-rya.mp3",
+      "exampleWords": [
+        {
+          "word": "リャマ",
+          "reading": "ryama",
+          "meaning": "llama",
+          "dictionarySlug": "ryama"
+        }
+      ]
+    },
+    {
+      "character": "リュ",
+      "romaji": "ryu",
+      "script": "katakana",
+      "row": "ry",
+      "audio": "katakana-ryu.mp3",
+      "exampleWords": [
+        {
+          "word": "リュック",
+          "reading": "ryukku",
+          "meaning": "rucksack",
+          "dictionarySlug": "ryukku"
+        }
+      ]
+    },
+    {
+      "character": "リョ",
+      "romaji": "ryo",
+      "script": "katakana",
+      "row": "ry",
+      "audio": "katakana-ryo.mp3",
+      "exampleWords": [
+        {
+          "word": "リョウ",
+          "reading": "ryou",
+          "meaning": "dormitory",
+          "dictionarySlug": "ryou"
+        }
+      ]
+    }
+  ]
+}
